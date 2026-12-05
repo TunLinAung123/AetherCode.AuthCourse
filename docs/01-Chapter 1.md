@@ -316,5 +316,3 @@ API Server မှာ အဓိကစစ်ရမယ်။ Client Screen ကိ�
 ASP.NET Core API Server → Dapper → Npgsql → Response
 
 </details>
-
-နောက် **“Next”** ဆိုရင် **သင်ခန်းစာ ၂ — HTTP Request / Response၊ Headers၊ Body နဲ့ Status Codes** ကို ဆက်သင်မယ်။

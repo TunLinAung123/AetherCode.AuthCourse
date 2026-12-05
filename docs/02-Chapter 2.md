@@ -592,5 +592,3 @@ Accept: application/json
 `Content-Type` က ပို့ထားတဲ့ Body ရဲ့ Format ကို ဖော်ပြတယ်။ `Accept` က Client လက်ခံချင်တဲ့ Response Format ကို ဖော်ပြတယ်။
 
 </details>
-
-နောက် **“Next”** ဆိုရင် **သင်ခန်းစာ ၃ — REST API၊ Endpoint နဲ့ HTTP Methods** ကို ဆက်သင်မယ်။
