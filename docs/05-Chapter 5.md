@@ -707,7 +707,8 @@ B Middleware က `next(context)` မခေါ်ဘဲ Response ပြန်လ�
 
 Startup နေရာမှာရေးထားတဲ့ Log က Browser Refresh လုပ်တိုင်း ထွက်မလား။ ဘာကြောင့်လဲ။
 
-### လေ့ကျင့်ခန်း အဖြေများ
+<details>
+<summary>လေ့ကျင့်ခန်း အဖြေကြည့်ရန်</summary>
 
 **၁။** `1.1.0-dev` ရမယ်။ Environment-specific Configuration က တူညီတဲ့ Key ကို Override လုပ်လို့ပါ။
 
@@ -730,4 +731,4 @@ A: After
 
 **၄။** မထွက်ပါဘူး။ Startup Code က App စတင်ချိန်မှာ အလုပ်လုပ်ပြီး Browser Refresh က Request အသစ်ပို့တာ ဖြစ်လို့ပါ။
 
-နောက် **“Next”** ဆိုရင် **သင်ခန်းစာ ၆ — Controllers၊ Routing၊ Model Binding နဲ့ DTOs** ကို ဆက်သင်မယ်။
+</details>

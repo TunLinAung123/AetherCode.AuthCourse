@@ -606,7 +606,8 @@ builder.Services.AddTransient<ScopedProbe>();
 
 Request ထဲက `scoped.sameInstance` က ဘာဖြစ်မလဲ။ စမ်းပြီးနောက် `AddScoped` ပြန်ထားပါ။
 
-### လေ့ကျင့်ခန်း အဖြေများ
+<details>
+<summary>လေ့ကျင့်ခန်း အဖြေကြည့်ရန်</summary>
 
 **၁။** `IGreetingService` လိုတဲ့အခါ `GreetingService` ပေးမယ်။ Scope တစ်ခုအတွင်း Instance တစ်ခုကို ပြန်သုံးမယ်။
 
@@ -616,4 +617,4 @@ Request ထဲက `scoped.sameInstance` က ဘာဖြစ်မလဲ။ စ�
 
 **၄။** `false` ဖြစ်မယ်။ Class အမည်က `ScopedProbe` ဖြစ်နေလည်း Registration က Transient ဆိုတော့ Lifetime က Transient ဖြစ်တယ်။
 
-နောက် **“Next”** ဆိုရင် **သင်ခန်းစာ ၈ — `async/await` နဲ့ `CancellationToken`** ကို ဆက်သင်မယ်။
+</details>

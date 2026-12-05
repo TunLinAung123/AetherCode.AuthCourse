@@ -562,7 +562,8 @@ GET /api/unknown
 
 တစ်ခုစီရဲ့ Status Code ကို ခန့်မှန်းပြီး `curl.exe -i` နဲ့ စစ်ပါ။
 
-### လေ့ကျင့်ခန်း အဖြေများ
+<details>
+<summary>လေ့ကျင့်ခန်း အဖြေကြည့်ရန်</summary>
 
 **လေ့ကျင့်ခန်း ၁**
 
@@ -590,4 +591,4 @@ Controller ရဲ့ `api/status` နဲ့ Method ရဲ့ `version` ပေါ
 
 ဒီအခန်းပြီးချိန်မှာ **Project Build အောင်မြင်ခြင်း၊ API Run နိုင်ခြင်းနဲ့ `/api/status` က JSON ပြန်ပေးခြင်း** သုံးခုကို ကိုယ်တိုင်စမ်းထားပါ။
 
-နောက် **“Next”** ဆိုရင် **သင်ခန်းစာ ၅ — `Program.cs`၊ Configuration နဲ့ Request Pipeline** ကို ဆက်သင်မယ်။
+</details>

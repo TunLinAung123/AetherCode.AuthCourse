@@ -632,7 +632,8 @@ Profile Preview Action မှာ `ProducesResponseType` Attributes ထည့်�
 
 Production Environment မှာ `/scalar` က `404` ဖြစ်ပေမယ့် `/api/status` က အလုပ်လုပ်နေတယ်။ ဘာကြောင့်လဲ။
 
-### လေ့ကျင့်ခန်း အဖြေများ
+<details>
+<summary>လေ့ကျင့်ခန်း အဖြေကြည့်ရန်</summary>
 
 **၁။**
 
@@ -652,4 +653,6 @@ Production Environment မှာ `/scalar` က `404` ဖြစ်ပေမယ့
 
 **၄။** Scalar နဲ့ OpenAPI Mapping ကို Development-only `if` ထဲမှာ ထားပြီး Controllers Mapping ကို အပြင်မှာထားလို့ပါ။
 
-နောက် **“Next”** ဆိုရင် **အပိုင်း ၂၊ သင်ခန်းစာ ၁၀ — Database၊ Table၊ Primary Key နဲ့ Foreign Key** ကို စမယ်။ PostgreSQL မချိတ်ခင် Database ဖွဲ့စည်းပုံကို User နဲ့ Session ဥပမာတွေဖြင့် လေ့လာမယ်။
+</details>
+
+နောက်ထပ် **အပိုင်း ၂၊ သင်ခန်းစာ ၁၀ — Database၊ Table၊ Primary Key နဲ့ Foreign Key** ကို စမယ်။ PostgreSQL မချိတ်ခင် Database ဖွဲ့စည်းပုံကို User နဲ့ Session ဥပမာတွေဖြင့် လေ့လာမယ်။

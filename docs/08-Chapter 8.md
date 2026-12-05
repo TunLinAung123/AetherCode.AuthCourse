@@ -679,7 +679,8 @@ Console.WriteLine("B");
 
 Client က Timeout ဖြစ်သွားရင် Database Insert မဖြစ်ခဲ့ဘူးလို့ သတ်မှတ်လို့ရသလား။
 
-### လေ့ကျင့်ခန်း အဖြေများ
+<details>
+<summary>လေ့ကျင့်ခန်း အဖြေကြည့်ရန်</summary>
 
 **၁။**
 
@@ -707,4 +708,4 @@ await Task.Delay(10000, cancellationToken);
 
 **၄။** မရပါဘူး။ Response မရခင် Database အလုပ် ပြီးဆုံးပြီးသား ဖြစ်နိုင်တယ်။
 
-နောက် **“Next”** ဆိုရင် **သင်ခန်းစာ ၉ — Scalar နဲ့ API စမ်းသပ်ခြင်း** ကို ဆက်သင်မယ်။ အရင်အခန်းတွေက Endpoints တွေကို Browser UI ကနေ Request ပို့စမ်းမယ်။
+</details>

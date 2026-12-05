@@ -720,7 +720,8 @@ Response—
 
 User က ကိုယ့် Display Name ပဲ ပြင်ခွင့်ရှိတယ်ဆိုရင် Request DTO ထဲမှာ `Role` နဲ့ `Status` ထည့်သင့်သလား။ ဘာကြောင့်လဲ။
 
-### လေ့ကျင့်ခန်း အဖြေများ
+<details>
+<summary>လေ့ကျင့်ခန်း အဖြေကြည့်ရန်</summary>
 
 **၁။**
 
@@ -758,4 +759,4 @@ public IActionResult GetDetails(
 
 **၄။** မထည့်သင့်ပါဘူး။ အဲဒီ Endpoint မှာ ပြင်ခွင့်ပေးမယ့် Field ကိုပဲ Request DTO ထဲ ထည့်သင့်တယ်။
 
-နောက် **“Next”** ဆိုရင် **သင်ခန်းစာ ၇ — Dependency Injection နဲ့ Service Lifetimes** ကို ဆက်သင်မယ်။
+</details>
