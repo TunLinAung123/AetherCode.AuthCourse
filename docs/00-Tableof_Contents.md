@@ -1,9 +1,3 @@
-ရတယ်။ **သင့်အတွက် .NET 10 Web API + PostgreSQL + Dapper + Authentication ကို project တစ်ခုတည်းနဲ့ အစကနေ အဆုံးထိ ဆက်တိုက်သင်မယ့် Course စီစဉ်ပေးမယ်။** ဒီမှာ **CoT ကို Course ရဲ့ Table of Contents — သင်ခန်းစာမာတိကာ** လို့ ယူထားပါတယ်။
-
-Course တစ်လျှောက် **User Management & Authentication API** တစ်ခု တည်ဆောက်မယ်။ **Controllers၊ PostgreSQL၊ Dapper နဲ့ ကိုယ်တိုင်ရေးတဲ့ Auth** ကို အဓိကသုံးမယ်။
-
-သင်ခန်းစာတိုင်းမှာ **သဘောတရား → ဘာကြောင့်လိုသလဲ → Code ရေးခြင်း → Request စမ်းခြင်း → လေ့ကျင့်ခန်း** ပုံစံနဲ့ သွားမယ်။
-
 ### အပိုင်း ၁ — Web API အခြေခံကို နားလည်ခြင်း
 
 1. Client၊ Server၊ API နဲ့ Database တို့ ဆက်သွယ်ပုံ
