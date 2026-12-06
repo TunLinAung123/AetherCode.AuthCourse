@@ -113,11 +113,11 @@ dotnet build
 Chapter 28 မှ Request Model ကို ဆက်လက်အသုံးပြုမည်။
 
 ```csharp
-namespace AuthCourse.Api.Features.DapperDemo;
+namespace AuthCourse.Api.Contracts.DapperDemo;
 
 public sealed record CreateDemoItemRequest(
     string Name,
-    bool IsEnabled);
+    bool IsEnabled = true);
 ```
 
 Request Model သည် Data ပုံစံကို ကိုယ်စားပြုမည်။ Validation Rules များကို နောက်ထပ် Class တစ်ခုတွင် ရေးသားမည်။
@@ -135,6 +135,7 @@ Features/DapperDemo/CreateDemoItemRequestValidator.cs
 ထို့နောက် အောက်ပါ Code ကို ရေးပါ။
 
 ```csharp
+using AuthCourse.Api.Contracts.DapperDemo;
 using FluentValidation;
 
 namespace AuthCourse.Api.Features.DapperDemo;
@@ -331,6 +332,7 @@ Request Flow ထဲသို့ မချိတ်မီ Validator ကို သ
 `Program.cs` ၏ ထိပ်တွင် အောက်ပါ Namespace မရှိသေးပါက ထည့်ပါ။
 
 ```csharp
+using AuthCourse.Api.Contracts.DapperDemo;
 using AuthCourse.Api.Features.DapperDemo;
 ```
 

@@ -171,16 +171,16 @@ var result =
 လက်ရှိ Flow အတွက် အခြေခံ Contract သည်—
 
 ```csharp
-namespace AuthCourse.Api.Features.DapperDemo;
+namespace AuthCourse.Api.Contracts.DapperDemo;
 
 public sealed record CreateDemoItemRequest(
     string Name,
-    bool IsEnabled);
+    bool IsEnabled = true);
 ```
 
 ဖြစ်သည်။
 
-ရှိပြီးသား Type က တူညီသော Contract ရှိနေပါက ထပ်မဖန်တီးပါနှင့်။
+ရှိပြီးသား Type က တူညီသော Contract ရှိနေပါက ထပ်မဖန်တီးပါနှင့်။ `IsEnabled = true` သည် Chapter 22 မှ သတ်မှတ်ခဲ့သော Default ဖြစ်ပြီး ယခုအခန်းတွင်လည်း ဆက်လက်ထိန်းသိမ်းထားသည်။
 
 ### ဘာကြောင့် `Id` မပါသနည်း
 
@@ -226,12 +226,16 @@ Chapter 27 ၏ Business Rule အရ `ITEM_CREATED` ကို Service က သတ�
 ဤအခန်းတွင် အသုံးပြုနေသော အနည်းဆုံး Response Contract သည်—
 
 ```csharp
-namespace AuthCourse.Api.Features.DapperDemo;
+namespace AuthCourse.Api.Contracts.DapperDemo;
 
-public sealed record DemoItemResponse(
-    long Id,
-    string Name,
-    bool IsEnabled);
+public sealed class DemoItemResponse
+{
+    public long Id { get; set; }
+
+    public string Name { get; set; } = "";
+
+    public bool IsEnabled { get; set; }
+}
 ```
 
 ဖြစ်သည်။
@@ -281,10 +285,12 @@ var response = ToResponse(item);
 အဓိက Mapping သဘောတရားမှာ—
 
 ```csharp
-new DemoItemResponse(
-    item.Id,
-    item.Name,
-    item.IsEnabled);
+new DemoItemResponse
+{
+    Id = item.Id,
+    Name = item.Name,
+    IsEnabled = item.IsEnabled
+};
 ```
 
 ဖြစ်သည်။
@@ -349,14 +355,14 @@ CreateDemoItemResult.Success success =>
 
 ## 28.11 Naming နှင့် File Organization
 
-ယခု Project အတွက် Feature Folder အတွင်း Types များကို ဆက်ထားနိုင်သည်။
+Request နှင့် Response များကို `Contracts/DapperDemo` တွင် ဆက်ထားမည်။ Service Result နှင့် Database Model ကို `Features/DapperDemo` တွင် ဆက်ထားမည်။ ယခင်အခန်းများမှ Folder နှင့် Namespace များကို ပြောင်းရန် မလိုအပ်ပါ။
 
 | File                       | တာဝန်                                 |
 | -------------------------- | ------------------------------------- |
-| `CreateDemoItemRequest.cs` | Create Input Contract                 |
-| `DemoItemResponse.cs`      | Item Output Contract                  |
-| `CreateDemoItemResult.cs`  | Service Outcome                       |
-| လက်ရှိ Item Model File     | Repository မှ ပြန်လာသော Internal Data |
+| `Contracts/DapperDemo/CreateDemoItemRequest.cs` | Create Input Contract                 |
+| `Contracts/DapperDemo/DemoItemResponse.cs`      | Item Output Contract                  |
+| `Features/DapperDemo/CreateDemoItemResult.cs`  | Service Outcome                       |
+| `Features/DapperDemo/DemoItem.cs` | Repository မှ ပြန်လာသော Internal Data |
 
 Type တစ်ခုစီကို File သီးခြားထားခြင်းသည် ရှာဖွေဖတ်ရှုရန် လွယ်စေသည်။ သို့သော် ယခုအခန်းအတွက် Projects အသစ်များ၊ Mapping Library သို့မဟုတ် Folder များစွာ ထပ်မဖန်တီးရပါ။
 
@@ -475,10 +481,12 @@ Request Model ခွဲထားခြင်းသည် Business Validation က
 လက်ရှိ Fields အနည်းငယ်အတွက်—
 
 ```csharp
-new DemoItemResponse(
-    item.Id,
-    item.Name,
-    item.IsEnabled);
+new DemoItemResponse
+{
+    Id = item.Id,
+    Name = item.Name,
+    IsEnabled = item.IsEnabled
+};
 ```
 
 ကဲ့သို့ Manual Mapping သည် ဖတ်ရလွယ်ပြီး Response ထဲပါဝင်မည့် Data ကို တိတိကျကျ မြင်နိုင်သည်။
