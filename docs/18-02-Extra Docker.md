@@ -21,19 +21,12 @@ Docker ကို နားလည်ဖို့ Docker မသုံးခင် 
 
 ### **Traditional Development Environment**
 
-ASP.NET Core API
-
-React Frontend
-
-PostgreSQL
-
-Redis
-
-.NET Runtime / Node.js / Dependencies
-
-Windows Operating System
-
-&#x20;Physical Computer
+```mermaid
+flowchart TB
+A["ASP.NET Core API"] & B["React Frontend"] & C["PostgreSQL"] & D["Redis"] --> E["Runtime / Dependencies"]
+E --> F["Windows Operating System"]
+F --> G["Physical Computer"]
+```
 
 ဒီ Project ကို ကိုယ့်ကွန်ပျူတာမှာ Run ဖို့ လိုအပ်တဲ့ Software တွေ အကုန် Install လုပ်ထားရမယ်။
 
@@ -63,35 +56,19 @@ Developer တွေကြားမှာ နာမည်ကြီးတဲ့ �
 
 ### **Docker Development Environment**
 
-API Container
-
-ASP.NET Core API
-
-.NET 10 Runtime
-
-Frontend Container
-
-React Frontend
-
-Web Server
-
-Database Container
-
-PostgreSQL
-
-DB Dependencies
-
-Cache Container
-
-Redis
-
-Redis Dependencies
-
-Docker Engine
-
-Host OS / Linux Environment
-
-&#x20;Physical Computer
+```mermaid
+flowchart TB
+subgraph Apps["Docker Containers"]
+direction LR
+A["API Container<br/>ASP.NET Core<br/>.NET 10 Runtime"]
+B["Frontend Container<br/>React<br/>Web Server"]
+C["Database Container<br/>PostgreSQL<br/>DB Dependencies"]
+D["Cache Container<br/>Redis<br/>Redis Dependencies"]
+end
+A & B & C & D --> E["Docker Engine"]
+E --> F["Host OS / Linux Environment"]
+F --> G["Physical Computer"]
+```
 
 Docker သုံးလိုက်တဲ့အခါ Application တစ်ခုချင်းစီဟာ သူ့အတွက် လိုအပ်တဲ့ Environment နဲ့အတူ Container တစ်ခုစီမှာ Run နိုင်ပါတယ်။
 
@@ -113,41 +90,23 @@ Docker သုံးလိုက်တဲ့အခါ Application တစ်ခု
 
 Docker Container ကို Virtual Machine (VM) နဲ့ ရောထွေးပြီး နားလည်တတ်ကြပါတယ်။ နှစ်ခုစလုံးက သီးခြား Environment တွေ ဖန်တီးပေးနိုင်ပေမဲ့ အလုပ်လုပ်ပုံ မတူပါဘူး။
 
-### **Virtual Machine**
-
-App A
-
-Libraries
-
-Guest OS
-
-App B
-
-Libraries
-
-Guest OS
-
-Hypervisor
-
-Host OS
-
-Hardware
-
-### **Docker Container**
-
-App A
-
-Libraries
-
-App B
-
-Libraries
-
-Docker Engine
-
-Shared Linux Kernel
-
-Hardware
+```mermaid
+flowchart LR
+subgraph VM["Virtual Machines"]
+direction TB
+A["App A + Libraries"] --> B["Guest OS / Kernel"]
+C["App B + Libraries"] --> D["Guest OS / Kernel"]
+B & D --> E["Hypervisor"]
+E --> F["Host OS / Kernel"]
+F --> G["Hardware"]
+end
+subgraph CT["Docker Containers"]
+direction TB
+H["App A + Libraries"] & I["App B + Libraries"] --> J["Docker Engine"]
+J --> K["Shared Linux Kernel"]
+K --> L["Hardware"]
+end
+```
 
 Linux Host ပေါ်ရှိ VM နှင့် Container တည်ဆောက်ပုံကို အလွယ်တကူ နားလည်စေရန် ဖော်ပြထားခြင်းဖြစ်သည်။
 
@@ -177,31 +136,17 @@ Container ဖြစ်လို့ Application Performance အမြဲတမ်
 
 ### **Windows မှာ Docker ဘယ်လိုအလုပ်လုပ်သလဲ**
 
-Windows မှာ Linux Container တွေ Run ဖို့ Linux Kernel လိုအပ်ပါတယ်။ Docker Desktop မှာ WSL 2 Backend ကို အသုံးပြုနိုင်ပါတယ်။&#x20;
+Windows မှာ Linux Container တွေ Run ဖို့ Linux Kernel လိုအပ်ပါတယ်။ Docker Desktop မှာ WSL 2 Backend ကို အသုံးပြုနိုင်ပါတယ်။ 
 
-[image](https://www.google.com/s2/favicons?domain=https://docs.docker.com&sz=32)
+```mermaid
+flowchart TB
+A["API Container"] & B["PostgreSQL Container"] & C["Redis Container"] --> D["Docker Engine"]
+D --> E["WSL 2 — Linux Kernel"]
+E --> F["Windows 11"]
+F --> G["Physical Computer"]
+```
 
-Docker Docs+1
-
-API
-
-Container
-
-PostgreSQL
-
-Container
-
-Redis
-
-Container
-
-Docker Engine
-
-WSL 2 — Linux Kernel
-
-Windows 11
-
-Physical Computer
+[Docker Desktop WSL 2 backend](https://docs.docker.com/desktop/features/wsl/)
 
 ## **3. Docker ရဲ့ အဓိက Components များ**
 
@@ -230,13 +175,17 @@ Docker Image ဆိုတာ Application တစ်ခုကို Run ဖို�
 
 ## **PostgreSQL Image**
 
-PostgreSQL Application Files
-
-Dependencies & Libraries
-
-Linux User-space Files
-
-Default Startup Configuration
+```mermaid
+flowchart TB
+subgraph IMG["PostgreSQL Image"]
+direction TB
+A["PostgreSQL Application Files"]
+B["Dependencies and Libraries"]
+C["Linux User-space Files"]
+D["Default Startup Configuration"]
+A ~~~ B ~~~ C ~~~ D
+end
+```
 
 Image ထဲမှာ သီးခြား Linux Kernel တစ်ခု ပါဝင်နေတာ မဟုတ်ပါဘူး။
 
@@ -252,21 +201,12 @@ Docker Container ဆိုတာ Docker Image တစ်ခုကို အခြ
 
 Image တစ်ခုတည်းကနေ Container အများကြီး ဖန်တီးနိုင်ပါတယ်။
 
-**PostgreSQL Image**
-
-postgres:17
-
-postgres-dev
-
-Port 5432Isolated instance
-
-postgres-test
-
-Port 5433Isolated instance
-
-postgres-demo
-
-Port 5434Isolated instance
+```mermaid
+flowchart TB
+A["PostgreSQL Image: postgres:17"] --> B["postgres-dev<br/>Host 5432 → 5432"]
+A --> C["postgres-test<br/>Host 5433 → 5432"]
+A --> D["postgres-demo<br/>Host 5434 → 5432"]
+```
 
 Container တစ်ခုစီမှာ ကိုယ်ပိုင် Process၊ Network Environment၊ Configuration နဲ့ Writable Filesystem Layer ရှိပါတယ်။
 
@@ -301,7 +241,7 @@ Docker Registry ဆိုတာ Docker Images တွေကို သိမ်း
 
 Docker Hub ကတော့ လူသုံးများတဲ့ Docker Registry တစ်ခုဖြစ်ပါတယ်။
 
-Website: [hub.docker.com](https://hub.docker.com/?utm_source=chatgpt.com)
+Website: [hub.docker.com](https://hub.docker.com/)
 
 Docker Hub ပေါ်မှာ အသင့်အသုံးပြုနိုင်တဲ့ Images တွေ ရှိပါတယ်။
 
@@ -317,23 +257,17 @@ Docker Hub ပေါ်မှာ အသင့်အသုံးပြုနိ�
 
 C# မှာ NuGet Package တွေကို NuGet Registry ကနေ Download ဆွဲသလို Docker Images တွေကို Registry ကနေ Download ဆွဲနိုင်ပါတယ်။
 
-**Docker Hub**
-
-Remote Registry
-
-docker pull
-
-**Local Image**
-
-docker run
-
-**Running Container**
+```mermaid
+flowchart TB
+A["Docker Hub / Remote Registry"] -->|docker pull| B["Local Image"]
+B -->|docker run| C["Running Container"]
+```
 
 # **Docker Practical — Lab 01**
 
 အခုကစပြီး Docker Desktop ဖွင့်ထားပြီး PowerShell သို့မဟုတ် Windows Terminal ကနေ လိုက်လံစမ်းသပ်နိုင်ပါတယ်။
 
-Docker Desktop မသွင်းရသေးရင် [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/?utm_source=chatgpt.com) ကနေ ရယူနိုင်ပါတယ်။
+Docker Desktop မသွင်းရသေးရင် [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/) ကနေ ရယူနိုင်ပါတယ်။
 
 ## **7. Docker Installation စစ်ဆေးခြင်း**
 
@@ -392,17 +326,9 @@ docker pull postgres:17
 
 ဒီ Command မှာ —
 
-docker pull
-
-postgres
-
-:
-
-17
-
-postgres — Image Repository Name
-
-17 — Image Tag
+| Command | Repository | Tag |
+| --- | --- | --- |
+| `docker pull` | `postgres` | `17` |
 
 Image Tag ဆိုတာ Image ရဲ့ Version သို့မဟုတ် Variant ကို သတ်မှတ်ပေးတဲ့ Label တစ်ခု ဖြစ်ပါတယ်။
 
@@ -461,11 +387,9 @@ docker run -d --name my-web -p 8080:80 nginx
 
 Container အလုပ်လုပ်နေပြီဆိုရင် Browser မှာ အောက်ပါ Address ဖွင့်ကြည့်ပါ။
 
-[http://localhost:8080](http://localhost:8080?utm_source=chatgpt.com)
+[http://localhost:8080](http://localhost:8080)
 
-[Exploring Microsoft Radius Application Platform - The New Stack](https://images.openai.com/static-rsc-4/TVh8NxOjrWasvQG3Ae95i_dL5bEu1nzCiftb6WYyr_LjVr4xiLzAtNVMkOMzC6ltoVuIbgWdRjISZ7WqIkfxo7zjjKHoeRP3LtK6wQOdnmlLpvhqERsg61q_SmMtQ8oMgSVNPldOcUffitxZS8h-BHqaUXWQmQKL24qPYpJdOz0?purpose=inline)
-
-[thenewstack.io](https://thenewstack.io/exploring-microsoft-radius-application-platform/?utm_source=chatgpt.com)
+> Expected browser output: **Welcome to nginx!**
 
 Nginx ရဲ့ Welcome Page ပေါ်လာပါမယ်။
 
@@ -481,21 +405,23 @@ Docker သုံးတဲ့အခါ အရေးအကြီးဆုံး Co
 
 ဒီမှာ ပထမနံပါတ်က Host Port ဖြစ်ပြီး ဒုတိယနံပါတ်က Container Port ဖြစ်ပါတယ်။
 
-Host Port 8080 → Container Port 80
+```mermaid
+flowchart TB
+A["Browser: localhost:8080"] --> B["Host Port 8080"]
+B -->|Docker port mapping| C["Nginx Container: Port 80"]
+```
 
 Container အတွင်းမှာ Nginx က Port 80 မှာ Listen လုပ်နေပါတယ်။ Windows Computer ရဲ့ Port 8080 ကို Request ပို့လိုက်ရင် Docker က Container ရဲ့ Port 80 ဆီ Forward လုပ်ပေးပါတယ်။
 
-### **Interactive Port Mapping နမူနာ**
+### **Port Mapping နမူနာ**
 
-Container Name
-
-Host Port
-
-Container Port
-
+```powershell
 docker run -d --name my-web -p 8080:80 nginx
+```
 
-&#x20;Copy CommandBrowser Address: http\://localhost:8080Default Nginx Image က Port 80 မှာ Listen လုပ်တာကြောင့် Nginx Configuration မပြောင်းသရွေ့ Container Port ကို 80 ထားပါ။
+Browser Address: http://localhost:8080
+
+Default Nginx Image က Port 80 မှာ Listen လုပ်တာကြောင့် Nginx Configuration မပြောင်းသရွေ့ Container Port ကို 80 ထားပါ။
 
 ### **Container နှစ်ခုကို တစ်ပြိုင်တည်း Run ခြင်း**
 
@@ -507,21 +433,11 @@ docker run -d --name web1 -p 8081:80 nginx
 docker run -d --name web2 -p 8082:80 nginx
 ```
 
-Windows Host
-
-**8081**
-
-Container web1
-
-**Port 80**
-
-Windows Host
-
-**8082**
-
-Container web2
-
-**Port 80**
+```mermaid
+flowchart LR
+A["Host Port 8081"] --> B["web1: Port 80"]
+C["Host Port 8082"] --> D["web2: Port 80"]
+```
 
 Container နှစ်ခုစလုံးက သူတို့ရဲ့ သီးခြား Network Environment မှာ Port 80 ကို အသုံးပြုနိုင်ပါတယ်။
 
@@ -536,6 +452,15 @@ docker run -d --name local-web -p 127.0.0.1:8083:80 nginx
 ## **12. Container Lifecycle**
 
 Container တွေမှာ State တွေ ရှိပါတယ်။
+
+```mermaid
+flowchart TB
+A["Docker Image"] -->|create| B["Created"]
+B -->|start| C["Running"]
+C -->|stop or exit| D["Exited / Stopped"]
+D -->|start| C
+D -->|rm| E["Removed"]
+```
 
 docker run = create + start (လိုအပ်ပါက image pull ပါလုပ်ပေးသည်)
 
@@ -590,7 +515,7 @@ docker rmi nginx
 
 Image ကို အသုံးပြုနေတဲ့ Containers တွေ ရှိနေရင် အရင်ဖယ်ရှားဖို့ လိုနိုင်ပါတယ်။
 
-### `docker run`**&#x20;နှင့်&#x20;**`docker start`**&#x20;ကွာခြားချက်**
+### `docker run`** နှင့် **`docker start`** ကွာခြားချက်**
 
 | docker run                  | docker start                          |
 | --------------------------- | ------------------------------------- |
@@ -683,24 +608,11 @@ PostgreSQL Official Image က သတ်မှတ်ထားတဲ့ Environmen
 }
 ```
 
-\<card gap={2}>\
-&#x20; \<box border radius="md" padding={3} align="center">\
-&#x20; \<icon name="code" size="xl"/>\
-&#x20; \*\*ASP.NET Core Web API\*\*\
-&#x20; \<caption>Visual Studio / Windows\</caption>\
-&#x20; \</box>\
-&#x20; \<row justify="center">\
-&#x20; \<icon name="arrow-down" color="secondary"/>\
-&#x20; \<caption>Npgsql — localhost:5433\</caption>\
-&#x20; \</row>\
-&#x20; \<box background="surface-tertiary" radius="md" padding={2} align="center">Docker Port Mapping 5433:5432\</box>\
-&#x20; \<row justify="center">\<icon name="arrow-down" color="secondary"/>\</row>\
-&#x20; \<box background="#2563eb" theme="dark" radius="md" padding={3} align="center">\
-&#x20; \<icon name="database" size="xl"/>\
-&#x20; \*\*PostgreSQL Container\*\*\
-&#x20; \<text size="sm">Port 5432\</text>\
-&#x20; \</box>\
-\</card>\
+```mermaid
+flowchart TB
+A["ASP.NET Core Web API<br/>Visual Studio / Windows"] -->|Npgsql: localhost:5433| B["Docker Port Mapping 5433:5432"]
+B --> C["PostgreSQL Container: Port 5432"]
+```
 
 ဒီလို Setup မှာ ASP.NET Core API ကို Docker ထဲ ထည့်စရာမလိုသေးပါဘူး။
 
@@ -756,40 +668,19 @@ Container တစ်ခုမှာ Writable Layer ရှိပါတယ်။ Co
 
 Database Data တွေကို Container Lifecycle နဲ့ မသက်ဆိုင်ဘဲ သီးခြား သိမ်းထားချင်ရင် Volume အသုံးပြုပါတယ်။
 
-\<card gap={3}>\
-&#x20; \<grid columns={2} gap={3}>\
-&#x20; \<grid-item>\
-&#x20; \<title size="sm" textAlign="center">Without Volume\</title>\
-&#x20; \<box border radius="md" padding={2} align="center">\
-&#x20; \<icon name="box" size="xl"/>\
-&#x20; \<text size="sm">Container\</text>\
-&#x20; \<box background="surface-tertiary" radius="sm" padding={2} width="100%" align="center">\
-&#x20; \<icon name="database"/>\
-&#x20; \<caption>Data in writable layer\</caption>\
-&#x20; \</box>\
-&#x20; \</box>\
-&#x20; \<row justify="center">\<icon name="arrow-down"/>\<caption>Remove\</caption>\</row>\
-&#x20; \<box border={{size:1,color:"#dc2626"}} radius="md" padding={3} align="center">\
-&#x20; \<icon name="trash-2" color="danger" size="xl"/>\
-&#x20; \<text size="sm" color="danger">Data Lost\</text>\
-&#x20; \</box>\
-&#x20; \</grid-item>\
-&#x20; \<grid-item>\
-&#x20; \<title size="sm" textAlign="center">With Named Volume\</title>\
-&#x20; \<box border radius="md" padding={2} align="center">\
-&#x20; \<icon name="box" size="xl"/>\
-&#x20; \<text size="sm">Container\</text>\
-&#x20; \</box>\
-&#x20; \<row justify="center">\<icon name="arrow-down-up"/>\<caption>Mount\</caption>\</row>\
-&#x20; \<box background="#2496ed" theme="dark" radius="md" padding={3} align="center">\
-&#x20; \<icon name="database" size="xl"/>\
-&#x20; \<text size="sm">Named Volume\</text>\
-&#x20; \<caption color="#e0f2fe">Persistent Data\</caption>\
-&#x20; \</box>\
-&#x20; \<text size="sm" textAlign="center" color="success">Container ဖျက်လည်း Volume ရှိနေမယ်\</text>\
-&#x20; \</grid-item>\
-&#x20; \</grid>\
-\</card>\
+```mermaid
+flowchart LR
+subgraph A["Without Volume"]
+direction TB
+X["Container writable layer"] -->|Remove container| Y["Data lost"]
+end
+subgraph B["With Named Volume"]
+direction TB
+Z["Container"] <-->|Mount| V[("Named Volume")]
+Z -->|Remove container| W["Container removed"]
+V --> P["Persistent data remains"]
+end
+```
 
 PostgreSQL Official Image က Anonymous Volume အသုံးပြုနိုင်တာကြောင့် Named Volume မသတ်မှတ်ထားတိုင်း Data ချက်ချင်းပျောက်သွားတာတော့ မဟုတ်ပါဘူး။ ဒါပေမဲ့ Data Storage ကို သေချာစွာ စီမံနိုင်ဖို့ Named Volume ကို သတ်မှတ်ပြီး အသုံးပြုသင့်ပါတယ်။
 
@@ -828,17 +719,12 @@ docker run -d `
 
 ### **Container ဖျက်ပြီး ပြန်တည်ဆောက်ခြင်း**
 
-**PostgreSQL Container A**
-
-Removed
-
-**postgres-data**
-
-Tables • Records • Database Files
-
-**PostgreSQL Container B**
-
-New Container — Same Compatible Data
+```mermaid
+flowchart TB
+A["PostgreSQL Container A"] -->|Mount| V[("postgres-data<br/>Tables and database files")]
+A -->|Remove| R["Container removed"]
+B["New compatible PostgreSQL Container B"] -->|Mount same volume| V
+```
 
 တူညီတဲ့ Named Volume ကို Compatible PostgreSQL Container အသစ်မှာ ပြန် Mount လုပ်နိုင်ပါတယ်။
 
@@ -856,17 +742,12 @@ docker network create app-network
 
 Container နှစ်ခုစလုံးကို အဲ့ဒီ Network မှာ ချိတ်ဆက်ထားနိုင်ပါတယ်။
 
-Docker Network — app-network
-
-**API**
-
-api-container
-
-**PostgreSQL**
-
-postgres-dev:5432
-
-Internal Communication
+```mermaid
+flowchart LR
+subgraph N["Docker Network: app-network"]
+A["API: api-container"] <-->|Internal communication| B["PostgreSQL: postgres-dev:5432"]
+end
+```
 
 ဒီအခါ API Container ရဲ့ Connection String မှာ —
 
@@ -893,17 +774,11 @@ API Container အတွင်းမှာ `localhost` လို့ခေါ်�
 
 Dockerfile ဆိုတာ Docker Image တည်ဆောက်ပုံ အဆင့်ဆင့်ကို ရေးသားထားတဲ့ Text File ဖြစ်ပါတယ်။
 
-**ASP.NET Core Source Code**
-
-**Dockerfile**
-
-docker build
-
-**Custom API Image**
-
-docker run
-
-**API Container**
+```mermaid
+flowchart TB
+A["ASP.NET Core Source Code"] & B["Dockerfile"] -->|docker build| C["Custom API Image"]
+C -->|docker run| D["API Container"]
+```
 
 ဥပမာ Publish လုပ်ပြီးသား .NET 10 Web API ကို Image တည်ဆောက်မယ်ဆိုရင် —
 
@@ -947,11 +822,9 @@ docker run -d --name myapi -p 5000:8080 myapi:1.0
 
 Project တစ်ခုမှာ Containers အများကြီး ရှိလာတဲ့အခါ `docker run` Commands တွေ တစ်ခုချင်းစီ ရိုက်နေရတာ အဆင်မပြေတော့ပါဘူး။
 
-Docker Compose က Multi-container Application တွေကို YAML Configuration File တစ်ခုနဲ့ စီမံနိုင်စေပါတယ်။&#x20;
+Docker Compose က Multi-container Application တွေကို YAML Configuration File တစ်ခုနဲ့ စီမံနိုင်စေပါတယ်။ 
 
-[image](https://www.google.com/s2/favicons?domain=https://docs.docker.com&sz=32)
-
-Docker Docs+1
+[Docker Compose documentation](https://docs.docker.com/compose/)
 
 ဥပမာ `compose.yaml` ဆိုတဲ့ File တစ်ခု ဆောက်ပါ။
 
@@ -990,21 +863,13 @@ docker compose up -d
 
 Command တစ်ကြောင်းတည်းနဲ့ Services နှစ်ခုစလုံးကို Run နိုင်ပါတယ်။
 
-**compose.yaml**
-
-docker compose up -d
-
-Compose Project Network
-
-**PostgreSQL**
-
-5435 → 5432
-
-**Redis**
-
-6380 → 6379
-
-postgres-data Volume
+```mermaid
+flowchart TB
+A["compose.yaml"] -->|docker compose up -d| B["Compose Project Network"]
+B --> C["PostgreSQL: 5435 → 5432"]
+B --> D["Redis: 6380 → 6379"]
+C <-->|Mount| E[("postgres-data Volume")]
+```
 
 အသုံးများတဲ့ Compose Commands တွေကတော့ —
 
@@ -1054,57 +919,45 @@ Windows မှာ Docker Desktop နဲ့ WSL 2 အသုံးပြုတဲ�
 
 ### **Stage 1 — Local Development**
 
-Windows Development Environment
-
-**ASP.NET Core**
-
-Visual Studio
-
-**React**
-
-Vite
-
-Docker Environment
-
-PostgreSQL
-
-Redis
+```mermaid
+flowchart TB
+subgraph W["Windows Development Environment"]
+A["ASP.NET Core / Visual Studio"]
+B["React / Vite"]
+subgraph D["Docker Environment"]
+C["PostgreSQL"]
+E["Redis"]
+end
+A --> C
+A --> E
+B --> A
+end
+```
 
 Database နဲ့ Supporting Services တွေကို Docker နဲ့ Run ထားမယ်။ ကိုယ်ရေးနေတဲ့ API နဲ့ Frontend ကိုတော့ IDE တွေမှာ ပုံမှန် Debug လုပ်မယ်။
 
 ### **Stage 2 — Integration Testing**
 
-Docker Compose Environment
-
-ASP.NET Core API
-
-React Frontend
-
-PostgreSQL
-
-Redis
-
-Docker Network + Volumes
+```mermaid
+flowchart TB
+subgraph D["Docker Compose Environment"]
+A["React Frontend"] --> B["ASP.NET Core API"]
+B --> C["PostgreSQL"]
+B --> E["Redis"]
+C --- V[("Database Volume")]
+end
+```
 
 Application တစ်ခုလုံးကို Docker Compose နဲ့ Run ပြီး Components အချင်းချင်း အလုပ်လုပ်ပုံ စမ်းသပ်မယ်။
 
 ### **Stage 3 — Production Deployment**
 
-**Developer**
-
-Git Push
-
-**GitHub / CI Pipeline**
-
-Build & Test
-
-Push Image
-
-**Container Registry**
-
-Pull & Deploy
-
-**Production Server**
+```mermaid
+flowchart TB
+A["Developer"] -->|Git push| B["GitHub / CI Pipeline"]
+B -->|Build, test and push image| C["Container Registry"]
+C -->|Pull and deploy| D["Production Server"]
+```
 
 Production Deployment မှာ HTTPS၊ Secrets Management၊ Database Backup၊ Health Check၊ Resource Limits နဲ့ Monitoring တို့ပါ ထည့်သွင်းစဉ်းစားရပါမယ်။
 
@@ -1141,55 +994,18 @@ Docker ကို Professional Developer တစ်ယောက်အနေနဲ�
 
 ## **Docker Developer Roadmap**
 
-0 / 12
-
-Chapter 01 — Docker Fundamentals
-
-Architecture, Image, Container, Registry
-
-Chapter 02 — Container Management
-
-Run, Start, Stop, Remove, Logs, Exec
-
-Chapter 03 — Port Mapping
-
-Host Port, Container Port, Localhost
-
-Chapter 04 — Environment Variables
-
-Application Configuration, Database Setup
-
-Chapter 05 — Storage Management
-
-Volumes, Bind Mounts, Persistence
-
-Chapter 06 — Docker Networking
-
-Bridge Networks, DNS, Container Communication
-
-Chapter 07 — Dockerfile
-
-Base Images, Layers, Build Cache
-
-Chapter 08 — Docker Compose
-
-Multi-container Application Management
-
-Chapter 09 — ASP.NET Core Dockerization
-
-.NET SDK, Runtime, Multi-stage Build
-
-Chapter 10 — Full-Stack Dockerization
-
-ASP.NET Core + PostgreSQL + React
-
-Chapter 11 — Docker Security
-
-Non-root Users, Secrets, Image Security
-
-Chapter 12 — Production Deployment
-
-Linux Server, Reverse Proxy, CI/CD
+- [ ] **Chapter 01 — Docker Fundamentals** — Architecture, Image, Container, Registry
+- [ ] **Chapter 02 — Container Management** — Run, Start, Stop, Remove, Logs, Exec
+- [ ] **Chapter 03 — Port Mapping** — Host Port, Container Port, Localhost
+- [ ] **Chapter 04 — Environment Variables** — Application Configuration, Database Setup
+- [ ] **Chapter 05 — Storage Management** — Volumes, Bind Mounts, Persistence
+- [ ] **Chapter 06 — Docker Networking** — Bridge Networks, DNS, Container Communication
+- [ ] **Chapter 07 — Dockerfile** — Base Images, Layers, Build Cache
+- [ ] **Chapter 08 — Docker Compose** — Multi-container Application Management
+- [ ] **Chapter 09 — ASP.NET Core Dockerization** — .NET SDK, Runtime, Multi-stage Build
+- [ ] **Chapter 10 — Full-Stack Dockerization** — ASP.NET Core + PostgreSQL + React
+- [ ] **Chapter 11 — Docker Security** — Non-root Users, Secrets, Image Security
+- [ ] **Chapter 12 — Production Deployment** — Linux Server, Reverse Proxy, CI/CD
 
 လက်တွေ့ လေ့ကျင့်ပြီးသွားတဲ့ အပိုင်းတွေကို အမှန်ခြစ်မှတ်ထားနိုင်ပါတယ်။
 
@@ -1197,33 +1013,14 @@ Linux Server, Reverse Proxy, CI/CD
 
 Docker ရဲ့ အခြေခံသဘောတရား တစ်ခုလုံးကို အောက်ပါပုံစံနဲ့ မှတ်ထားနိုင်ပါတယ်။
 
-**Dockerfile**
-
-တည်ဆောက်ပုံ လမ်းညွှန်ချက်
-
-Build
-
-**Docker Image**
-
-Application Template
-
-Run
-
-**Docker Container**
-
-Application Instance
-
-**Volume**
-
-Data Storage
-
-**Network**
-
-Communication
-
-**Port**
-
-External Access
+```mermaid
+flowchart TB
+A["Dockerfile: Build Instructions"] -->|Build| B["Docker Image: Application Template"]
+B -->|Run| C["Docker Container: Application Instance"]
+C --- D["Volume: Data Storage"]
+C --- E["Network: Communication"]
+C --- F["Port: External Access"]
+```
 
 ကိုယ့်ရဲ့ AuthCourse နဲ့ Full-Stack Development လေ့လာမှုအတွက်တော့ ပထမဆုံး PostgreSQL Database ကို Docker နဲ့ သေချာစွာ စီမံနိုင်အောင် လေ့ကျင့်သင့်ပါတယ်။ အဲ့ဒီနောက်မှ ASP.NET Core API ကို Dockerize လုပ်တာ၊ Docker Compose အသုံးပြုတာတို့ကို ဆက်သွားရင် ပိုမိုနားလည်လွယ်ပါလိမ့်မယ်။
 
@@ -1231,6 +1028,6 @@ External Access
 
 **Official Learning Resources**
 
-- [Docker Official Documentation](https://docs.docker.com/get-started/?utm_source=chatgpt.com)
-- [Docker Containers Learning Path](https://docs.docker.com/learn/paths/get-started-with-docker-containers/?utm_source=chatgpt.com)
-- [Docker Hub](https://hub.docker.com/?utm_source=chatgpt.com)
+- [Docker Official Documentation](https://docs.docker.com/get-started/)
+- [Docker Containers Learning Path](https://docs.docker.com/learn/paths/get-started-with-docker-containers/)
+- [Docker Hub](https://hub.docker.com/)
