@@ -15,11 +15,13 @@
 10. Database၊ Table၊ Primary Key နဲ့ Foreign Key
 11. PostgreSQL တပ်ဆင်ခြင်းနဲ့ pgAdmin အသုံးပြုခြင်း
 12. PostgreSQL Data Types နဲ့ `TIMESTAMPTZ`
+    GitLab 01 — Fundamentals & Project Setup
 13. `SELECT`၊ `INSERT`၊ `UPDATE`၊ `DELETE`
 14. Constraints၊ Unique Keys နဲ့ Indexes
 15. Relationships နဲ့ JOINs
 16. Transactions၊ Commit နဲ့ Rollback
 17. Project ရဲ့ Database Schema ရေးဆွဲခြင်း
+    DockerLab 01 — Database Environment
 
 ### အပိုင်း ၃ — Dapper နဲ့ Data Access
 
@@ -33,6 +35,7 @@
 25. Service နဲ့ Repository တာဝန်ခွဲခြင်း
 26. `DbSession` နဲ့ Unit of Work
 27. Repository များကြား Transaction တစ်ခုတည်း အသုံးပြုခြင်း
+    GitLab 02 — Daily Team Workflow
 
 ### အပိုင်း ၄ — Auth မထည့်ခင် API ကို စနစ်တကျရေးခြင်း
 
@@ -43,6 +46,8 @@
 32. Logging နဲ့ Sensitive Data ကို ထိန်းသိမ်းခြင်း
 33. Configuration၊ Options Pattern နဲ့ Secrets
 34. User CRUD ကို အရင်တည်ဆောက်ပြီး Data Flow နားလည်ခြင်း
+    GitLab 03 — Pull Request & Code Review
+    DockerLab 02 — API Containerization
 
 ### အပိုင်း ၅ — Authentication အလုပ်လုပ်ပုံ
 
@@ -67,6 +72,7 @@
 50. Access Token ထုတ်ခြင်းနဲ့ Validate လုပ်ခြင်း
 51. Protected Endpoint နဲ့ Current User ID ရယူခြင်း
 52. Failed Login Attempts နဲ့ Temporary Lockout
+    GitLab 04 — Merge Conflicts
 
 ### အပိုင်း ၇ — Authorization နဲ့ User Management
 
@@ -78,6 +84,7 @@
 58. ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း
 59. Active၊ Suspended၊ Blocked Status
 60. Token ထုတ်ပြီးနောက် User Status ပြောင်းသွားတဲ့အခါ ကိုင်တွယ်ခြင်း
+    GitLab 05 — Mistakes & Recovery
 
 ### အပိုင်း ၈ — Refresh Token နဲ့ Session Management
 
@@ -103,6 +110,7 @@
 77. Password ပြောင်းပြီး Session များ Revoke လုပ်ခြင်း
 78. Admin / Staff-assisted Password Reset
 79. Login / Register / Reset Endpoints အတွက် Rate Limiting
+    GitLab 06 — Team Simulation
 
 ### အပိုင်း ၁၀ — Web နဲ့ Mobile မှာ အသုံးပြုခြင်း
 
@@ -120,6 +128,7 @@
 88. Expired / Revoked / Reused Token စမ်းခြင်း
 89. Integration Tests နဲ့ Test Database
 90. Database Schema Changes နဲ့ Deployment Configuration
+    DockerLab 03 — Production & Deployment
 91. HTTPS၊ Production Secrets နဲ့ Logging
 92. API နဲ့ PostgreSQL ကို Deploy လုပ်ခြင်း
 
