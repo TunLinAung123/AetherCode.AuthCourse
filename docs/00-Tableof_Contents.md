@@ -1,135 +1,196 @@
-### အပိုင်း ၁ — Web API အခြေခံကို နားလည်ခြင်း
+# AuthCourse — Table of Contents
 
-1. Client၊ Server၊ API နဲ့ Database တို့ ဆက်သွယ်ပုံ
-2. HTTP Request / Response၊ Headers၊ Body နဲ့ Status Codes
-3. REST API၊ Endpoint နဲ့ HTTP Methods
-4. .NET 10 Web API project တည်ဆောက်ခြင်း
-5. `Program.cs`၊ Configuration နဲ့ Request Pipeline
-6. Controllers၊ Routing၊ Model Binding နဲ့ DTOs
-7. Dependency Injection နဲ့ Service Lifetimes
-8. `async/await` နဲ့ `CancellationToken`
-9. Scalar နဲ့ API စမ်းသပ်ခြင်း
+ASP.NET Core Authentication & Authorization ကို အခြေခံမှစ၍ အဆင့်ဆင့် လေ့လာရန် သင်ရိုးစာရင်းဖြစ်သည်။
 
-### အပိုင်း ၂ — PostgreSQL နဲ့ Database အခြေခံ
+## ဖတ်ရှုလေ့လာရန် လမ်းညွှန်
 
-10. Database၊ Table၊ Primary Key နဲ့ Foreign Key
-11. PostgreSQL တပ်ဆင်ခြင်းနဲ့ pgAdmin အသုံးပြုခြင်း
-12. PostgreSQL Data Types နဲ့ `TIMESTAMPTZ`
-    GitLab 01 — Fundamentals & Project Setup
-13. `SELECT`၊ `INSERT`၊ `UPDATE`၊ `DELETE`
-14. Constraints၊ Unique Keys နဲ့ Indexes
-15. Relationships နဲ့ JOINs
-16. Transactions၊ Commit နဲ့ Rollback
-17. Project ရဲ့ Database Schema ရေးဆွဲခြင်း
-    DockerLab 01 — Database Environment
+- အောက်ပါဇယားများကို အပေါ်မှအောက်သို့ အစဉ်လိုက် ဖတ်ပါ။ Git Lab နှင့် Docker Lab များကိုလည်း တွေ့သည့်နေရာတွင် လေ့ကျင့်ပြီးမှ နောက်အခန်းသို့ ဆက်ပါ။
+- Chapter နံပါတ်များသည် မူလအတိုင်း 1–92 ဖြစ်သည်။ Lab များသည် Chapter နံပါတ်ထဲ မပါဝင်သော ဖြည့်စွက်လက်တွေ့သင်ခန်းစာများ ဖြစ်သည်။
+- **ဖတ်ရှုနိုင်ပြီ** ဟု ဖော်ပြထားသော သင်ခန်းစာများတွင် File Link ပါရှိသည်။ **စီစဉ်ထားဆဲ** ဟု ဖော်ပြထားသော အခန်းနှင့် Lab များအတွက် သင်ခန်းစာဖိုင် မထည့်ရသေးပါ။ ယင်းအခြေအနေသည် Repository တွင် ဖိုင်ရှိမရှိကိုသာ ဖော်ပြခြင်းဖြစ်ပြီး သင်ယူသူ၏ ပြီးဆုံးမှုကို မဆိုလိုပါ။
+- File အမည်ထက် ဤစာမျက်နှာရှိ ဖတ်ရှုရမည့်အစီအစဉ်ကို လိုက်နာပါ။ ဥပမာ `28-01-GitLab 02.md` ကို Chapter 27 ပြီးနောက်၊ Chapter 28 မတိုင်မီ ဖတ်ရမည်။
 
-### အပိုင်း ၃ — Dapper နဲ့ Data Access
+## Lab များကို ဘယ်အချိန် လေ့လာရမလဲ
 
-18. ADO.NET၊ Npgsql နဲ့ Dapper တို့ရဲ့ တာဝန်
-19. `NpgsqlDataSource` နဲ့ Connection Pooling
-20. Dapper Query / Execute Methods
-21. Parameterized Queries နဲ့ SQL Injection
-22. PostgreSQL `RETURNING` အသုံးပြုခြင်း
-23. Database Column နဲ့ C# Property Mapping
-24. Repository တည်ဆောက်ခြင်း
-25. Service နဲ့ Repository တာဝန်ခွဲခြင်း
-26. `DbSession` နဲ့ Unit of Work
-27. Repository များကြား Transaction တစ်ခုတည်း အသုံးပြုခြင်း
-    GitLab 02 — Daily Team Workflow
+| ဖြည့်စွက်သင်ခန်းစာ | လေ့လာရမည့်အချိန် | အခြေအနေ |
+| --- | --- | --- |
+| [Git Lab 01 — Fundamentals & Project Setup](./13-01-GitLab%2001.md) | Chapter 12 ပြီးနောက်၊ Chapter 13 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
+| [Docker Lab 01 — Fundamentals & Database Environment](./18-01-DockerLab%2001.md) | Chapter 17 ပြီးနောက်၊ Chapter 18 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
+| [Git Lab 02 — Daily Team Workflow](./28-01-GitLab%2002.md) | Chapter 27 ပြီးနောက်၊ Chapter 28 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
+| Git Lab 03 — Pull Request & Code Review | Chapter 34 ပြီးနောက်၊ Chapter 35 မတိုင်မီ | စီစဉ်ထားဆဲ |
+| Docker Lab 02 — API Containerization | Chapter 34 ပြီးနောက်၊ Chapter 35 မတိုင်မီ | စီစဉ်ထားဆဲ |
+| Git Lab 04 — Merge Conflicts | Chapter 52 ပြီးနောက်၊ Chapter 53 မတိုင်မီ | စီစဉ်ထားဆဲ |
+| Git Lab 05 — Mistakes & Recovery | Chapter 60 ပြီးနောက်၊ Chapter 61 မတိုင်မီ | စီစဉ်ထားဆဲ |
+| Git Lab 06 — Team Simulation | Chapter 79 ပြီးနောက်၊ Chapter 80 မတိုင်မီ | စီစဉ်ထားဆဲ |
+| Docker Lab 03 — Production & Deployment | Chapter 90 ပြီးနောက်၊ Chapter 91 မတိုင်မီ | စီစဉ်ထားဆဲ |
 
-### အပိုင်း ၄ — Auth မထည့်ခင် API ကို စနစ်တကျရေးခြင်း
+## ဖြည့်စွက်ဖတ်ရှုရန်
 
-28. Request / Response Models ခွဲခြင်း
-29. FluentValidation နဲ့ Input Validation
-30. Validation ကို Request Flow ထဲ ချိတ်ဆက်ခြင်း
-31. Global Exception Handling နဲ့ Problem Details
-32. Logging နဲ့ Sensitive Data ကို ထိန်းသိမ်းခြင်း
-33. Configuration၊ Options Pattern နဲ့ Secrets
-34. User CRUD ကို အရင်တည်ဆောက်ပြီး Data Flow နားလည်ခြင်း
-    GitLab 03 — Pull Request & Code Review
-    DockerLab 02 — API Containerization
+| အကြောင်းအရာ | အသုံးပြုပုံ |
+| --- | --- |
+| [Typed Results — `Results<...>` နှင့် `TypedResults`](./10-01-Note%201.md) | Controller Return Types ကို ပြန်လည်လေ့လာရန် ဖြည့်စွက်မှတ်စု |
+| [Docker Basic — အခြေခံရှင်းလင်းချက်](./18-02-Extra%20Docker.md) | Docker Lab 01 နှင့်တွဲ၍ လိုအပ်သလို ဖတ်ရှုရန်။ ဤဖိုင်အတွင်းရှိ Practical Lab နံပါတ်များသည် AuthCourse ၏ Docker Lab 01–03 အစီအစဉ်နှင့် သီးခြားဖြစ်သည်။ Course Database ပြင်ဆင်ရာတွင် Docker Lab 01 ၏ အမည်များနှင့် Settings များကို လိုက်နာပါ။ |
 
-### အပိုင်း ၅ — Authentication အလုပ်လုပ်ပုံ
+## အပိုင်း ၁ — Web API အခြေခံကို နားလည်ခြင်း
 
-35. Authentication နဲ့ Authorization ကွာခြားချက်
-36. Password Hashing၊ Salt နဲ့ BCrypt
-37. Cookie Auth နဲ့ Bearer Token Auth
-38. JWT Header၊ Payload၊ Signature
-39. JWT ကို ဖတ်ခြင်းနဲ့ Validate လုပ်ခြင်း ကွာခြားချက်
-40. Claims၊ Identity နဲ့ `ClaimsPrincipal`
-41. Authentication Scheme၊ Handler နဲ့ Middleware
-42. `AddAuthentication()`၊ `UseAuthentication()` နဲ့ `[Authorize]`
-43. `401 Unauthorized` နဲ့ `403 Forbidden`
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 1 | [Client၊ Server၊ API နဲ့ Database တို့ ဆက်သွယ်ပုံ](./01-Chapter%201.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 2 | [HTTP Request / Response၊ Headers၊ Body နဲ့ Status Codes](./02-Chapter%202.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 3 | [REST API၊ Endpoint နဲ့ HTTP Methods](./03-Chapter%203.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 4 | [.NET 10 Web API project တည်ဆောက်ခြင်း](./04-Chapter%204.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 5 | [`Program.cs`၊ Configuration နဲ့ Request Pipeline](./05-Chapter%205.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 6 | [Controllers၊ Routing၊ Model Binding နဲ့ DTOs](./06-Chapter%206.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 7 | [Dependency Injection နဲ့ Service Lifetimes](./07-Chapter%207.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 8 | [`async/await` နဲ့ `CancellationToken`](./08-Chapter%208.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 9 | [Scalar နဲ့ API စမ်းသပ်ခြင်း](./09-Chapter%209.md) | ဖတ်ရှုနိုင်ပြီ |
 
-### အပိုင်း ၆ — Register နဲ့ Login တည်ဆောက်ခြင်း
+## အပိုင်း ၂ — PostgreSQL နဲ့ Database အခြေခံ
 
-44. Users Table နဲ့ Account Rules သတ်မှတ်ခြင်း
-45. Phone Number နဲ့ Password Validation
-46. Register Flow နဲ့ Duplicate Account Handling
-47. Password Hash သိမ်းခြင်းနဲ့ Verify လုပ်ခြင်း
-48. Login Flow နဲ့ Generic Error Responses
-49. JWT Options နဲ့ Token Service
-50. Access Token ထုတ်ခြင်းနဲ့ Validate လုပ်ခြင်း
-51. Protected Endpoint နဲ့ Current User ID ရယူခြင်း
-52. Failed Login Attempts နဲ့ Temporary Lockout
-    GitLab 04 — Merge Conflicts
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 10 | [Database၊ Table၊ Primary Key နဲ့ Foreign Key](./10-Chapter%2010.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 11 | [PostgreSQL တပ်ဆင်ခြင်းနဲ့ pgAdmin အသုံးပြုခြင်း](./11-Chapter%2011.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 12 | [PostgreSQL Data Types နဲ့ `TIMESTAMPTZ`](./12-Chapter%2012.md) | ဖတ်ရှုနိုင်ပြီ |
+| **Git Lab 01** | [Fundamentals & Project Setup](./13-01-GitLab%2001.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 13 | [`SELECT`၊ `INSERT`၊ `UPDATE`၊ `DELETE`](./13-Chapter%2013.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 14 | [Constraints၊ Unique Keys နဲ့ Indexes](./14-Chapter%2014.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 15 | [Relationships နဲ့ JOINs](./15-Chapter%2015.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 16 | [Transactions၊ Commit နဲ့ Rollback](./16-Chapter%2016.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 17 | [Project ရဲ့ Database Schema ရေးဆွဲခြင်း](./17-Chapter%2017.md) | ဖတ်ရှုနိုင်ပြီ |
+| **Docker Lab 01** | [Fundamentals & Database Environment](./18-01-DockerLab%2001.md) | ဖတ်ရှုနိုင်ပြီ |
 
-### အပိုင်း ၇ — Authorization နဲ့ User Management
+Docker အခြေခံကို ပိုမိုရှင်းလင်းစွာ နားလည်လိုပါက အပေါ်ရှိ **Docker Basic** ဖြည့်စွက်စာကို တွဲဖတ်နိုင်သည်။
 
-53. Admin၊ Staff၊ User Roles
-54. Role-based Authorization
-55. Claim-based နဲ့ Policy-based Authorization
-56. Admin / Staff က Account ဖန်တီးခွင့် သတ်မှတ်ခြင်း
-57. PREPAID / CREDIT Account Rules
-58. ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း
-59. Active၊ Suspended၊ Blocked Status
-60. Token ထုတ်ပြီးနောက် User Status ပြောင်းသွားတဲ့အခါ ကိုင်တွယ်ခြင်း
-    GitLab 05 — Mistakes & Recovery
 
-### အပိုင်း ၈ — Refresh Token နဲ့ Session Management
+## အပိုင်း ၃ — Dapper နဲ့ Data Access
 
-61. Access Token တစ်ခုတည်း ဘာကြောင့် မလုံလောက်သလဲ
-62. Refresh Token နဲ့ User Session ဆက်နွယ်ပုံ
-63. Secure Random Token ထုတ်ခြင်းနဲ့ Token Hash သိမ်းခြင်း
-64. Login မှာ Session နဲ့ Refresh Token ဖန်တီးခြင်း
-65. Refresh Endpoint တည်ဆောက်ခြင်း
-66. Refresh Token Rotation
-67. Token Reuse Detection နဲ့ Session Revocation
-68. Refresh Requests တစ်ပြိုင်နက်လာခြင်းနဲ့ Transactions
-69. Current Session Logout
-70. Logout All Devices
-71. Active Sessions ကြည့်ခြင်းနဲ့ Device တစ်ခုချင်း Logout
-72. Logout ပြီးနောက် Access Token သက်တမ်းကို ကိုင်တွယ်ခြင်း
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 18 | [ADO.NET၊ Npgsql နဲ့ Dapper တို့ရဲ့ တာဝန်](./18-Chapter%2018.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 19 | [`NpgsqlDataSource` နဲ့ Connection Pooling](./19-Chapter%2019.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 20 | [Dapper Query / Execute Methods](./20-Chapter%2020.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 21 | [Parameterized Queries နဲ့ SQL Injection](./21-Chapter%2021.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 22 | [PostgreSQL `RETURNING` အသုံးပြုခြင်း](./22-Chapter%2022.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 23 | [Database Column နဲ့ C# Property Mapping](./23-Chapter%2023.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 24 | [Repository တည်ဆောက်ခြင်း](./24-Chapter%2024.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 25 | [Service နဲ့ Repository တာဝန်ခွဲခြင်း](./25-Chapter%2025.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 26 | [`DbSession` နဲ့ Unit of Work](./26-Chapter%2026.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 27 | [Repository များကြား Transaction တစ်ခုတည်း အသုံးပြုခြင်း](./27-Chapter%2027.md) | ဖတ်ရှုနိုင်ပြီ |
+| **Git Lab 02** | [Daily Team Workflow](./28-01-GitLab%2002.md) | ဖတ်ရှုနိုင်ပြီ |
 
-### အပိုင်း ၉ — Password Reset နဲ့ Account Security
+## အပိုင်း ၄ — Auth မထည့်ခင် API ကို စနစ်တကျရေးခြင်း
 
-73. Change Password နဲ့ Forgot Password ကွာခြားချက်
-74. Password Reset Token ထုတ်ခြင်းနဲ့ Hash သိမ်းခြင်း
-75. Expiry၊ Single Use နဲ့ Account Enumeration
-76. Reset Password Endpoint
-77. Password ပြောင်းပြီး Session များ Revoke လုပ်ခြင်း
-78. Admin / Staff-assisted Password Reset
-79. Login / Register / Reset Endpoints အတွက် Rate Limiting
-    GitLab 06 — Team Simulation
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 28 | [Request / Response Models ခွဲခြင်း](./28-Chapter%2028.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 29 | [FluentValidation နဲ့ Input Validation](./29-Chapter%2029.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 30 | Validation ကို Request Flow ထဲ ချိတ်ဆက်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 31 | Global Exception Handling နဲ့ Problem Details | စီစဉ်ထားဆဲ |
+| Chapter 32 | Logging နဲ့ Sensitive Data ကို ထိန်းသိမ်းခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 33 | Configuration၊ Options Pattern နဲ့ Secrets | စီစဉ်ထားဆဲ |
+| Chapter 34 | User CRUD ကို အရင်တည်ဆောက်ပြီး Data Flow နားလည်ခြင်း | စီစဉ်ထားဆဲ |
+| **Git Lab 03** | Pull Request & Code Review | စီစဉ်ထားဆဲ |
+| **Docker Lab 02** | API Containerization | စီစဉ်ထားဆဲ |
 
-### အပိုင်း ၁၀ — Web နဲ့ Mobile မှာ အသုံးပြုခြင်း
+## အပိုင်း ၅ — Authentication အလုပ်လုပ်ပုံ
 
-80. Browser နဲ့ Mobile Token Storage ကွာခြားချက်
-81. React SPA Login / Refresh / Logout Flow
-82. HttpOnly Cookie၊ CORS နဲ့ CSRF
-83. Flutter မှာ Secure Storage နဲ့ Bearer Token
-84. Token Expired ဖြစ်တဲ့အခါ Refresh နဲ့ Retry
-85. Refresh မအောင်မြင်တဲ့အခါ Login ပြန်ဝင်စေခြင်း
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 35 | Authentication နဲ့ Authorization ကွာခြားချက် | စီစဉ်ထားဆဲ |
+| Chapter 36 | Password Hashing၊ Salt နဲ့ BCrypt | စီစဉ်ထားဆဲ |
+| Chapter 37 | Cookie Auth နဲ့ Bearer Token Auth | စီစဉ်ထားဆဲ |
+| Chapter 38 | JWT Header၊ Payload၊ Signature | စီစဉ်ထားဆဲ |
+| Chapter 39 | JWT ကို ဖတ်ခြင်းနဲ့ Validate လုပ်ခြင်း ကွာခြားချက် | စီစဉ်ထားဆဲ |
+| Chapter 40 | Claims၊ Identity နဲ့ `ClaimsPrincipal` | စီစဉ်ထားဆဲ |
+| Chapter 41 | Authentication Scheme၊ Handler နဲ့ Middleware | စီစဉ်ထားဆဲ |
+| Chapter 42 | `AddAuthentication()`၊ `UseAuthentication()` နဲ့ `[Authorize]` | စီစဉ်ထားဆဲ |
+| Chapter 43 | `401 Unauthorized` နဲ့ `403 Forbidden` | စီစဉ်ထားဆဲ |
 
-### အပိုင်း ၁၁ — စမ်းသပ်ခြင်းနဲ့ Deployment
+## အပိုင်း ၆ — Register နဲ့ Login တည်ဆောက်ခြင်း
 
-86. Register → Login → Protected API → Refresh → Logout စမ်းခြင်း
-87. Role၊ Status နဲ့ Lockout စမ်းခြင်း
-88. Expired / Revoked / Reused Token စမ်းခြင်း
-89. Integration Tests နဲ့ Test Database
-90. Database Schema Changes နဲ့ Deployment Configuration
-    DockerLab 03 — Production & Deployment
-91. HTTPS၊ Production Secrets နဲ့ Logging
-92. API နဲ့ PostgreSQL ကို Deploy လုပ်ခြင်း
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 44 | Users Table နဲ့ Account Rules သတ်မှတ်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 45 | Phone Number နဲ့ Password Validation | စီစဉ်ထားဆဲ |
+| Chapter 46 | Register Flow နဲ့ Duplicate Account Handling | စီစဉ်ထားဆဲ |
+| Chapter 47 | Password Hash သိမ်းခြင်းနဲ့ Verify လုပ်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 48 | Login Flow နဲ့ Generic Error Responses | စီစဉ်ထားဆဲ |
+| Chapter 49 | JWT Options နဲ့ Token Service | စီစဉ်ထားဆဲ |
+| Chapter 50 | Access Token ထုတ်ခြင်းနဲ့ Validate လုပ်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 51 | Protected Endpoint နဲ့ Current User ID ရယူခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 52 | Failed Login Attempts နဲ့ Temporary Lockout | စီစဉ်ထားဆဲ |
+| **Git Lab 04** | Merge Conflicts | စီစဉ်ထားဆဲ |
 
-**သင်ပြီးရင် Auth code ကို လိုက်ကူးနိုင်ရုံအပြင် Request ဝင်လာချိန်ကနေ Database၊ Token၊ Permission စစ်တဲ့အထိ flow တစ်ခုလုံးကို ရှင်းပြနိုင်ပြီး ကိုယ်တိုင်ပြင်ဆင်တိုးချဲ့နိုင်ဖို့ ရည်ရွယ်ထားပါတယ်။**
+## အပိုင်း ၇ — Authorization နဲ့ User Management
+
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 53 | Admin၊ Staff၊ User Roles | စီစဉ်ထားဆဲ |
+| Chapter 54 | Role-based Authorization | စီစဉ်ထားဆဲ |
+| Chapter 55 | Claim-based နဲ့ Policy-based Authorization | စီစဉ်ထားဆဲ |
+| Chapter 56 | Admin / Staff က Account ဖန်တီးခွင့် သတ်မှတ်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 57 | PREPAID / CREDIT Account Rules | စီစဉ်ထားဆဲ |
+| Chapter 58 | ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 59 | Active၊ Suspended၊ Blocked Status | စီစဉ်ထားဆဲ |
+| Chapter 60 | Token ထုတ်ပြီးနောက် User Status ပြောင်းသွားတဲ့အခါ ကိုင်တွယ်ခြင်း | စီစဉ်ထားဆဲ |
+| **Git Lab 05** | Mistakes & Recovery | စီစဉ်ထားဆဲ |
+
+## အပိုင်း ၈ — Refresh Token နဲ့ Session Management
+
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 61 | Access Token တစ်ခုတည်း ဘာကြောင့် မလုံလောက်သလဲ | စီစဉ်ထားဆဲ |
+| Chapter 62 | Refresh Token နဲ့ User Session ဆက်နွယ်ပုံ | စီစဉ်ထားဆဲ |
+| Chapter 63 | Secure Random Token ထုတ်ခြင်းနဲ့ Token Hash သိမ်းခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 64 | Login မှာ Session နဲ့ Refresh Token ဖန်တီးခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 65 | Refresh Endpoint တည်ဆောက်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 66 | Refresh Token Rotation | စီစဉ်ထားဆဲ |
+| Chapter 67 | Token Reuse Detection နဲ့ Session Revocation | စီစဉ်ထားဆဲ |
+| Chapter 68 | Refresh Requests တစ်ပြိုင်နက်လာခြင်းနဲ့ Transactions | စီစဉ်ထားဆဲ |
+| Chapter 69 | Current Session Logout | စီစဉ်ထားဆဲ |
+| Chapter 70 | Logout All Devices | စီစဉ်ထားဆဲ |
+| Chapter 71 | Active Sessions ကြည့်ခြင်းနဲ့ Device တစ်ခုချင်း Logout | စီစဉ်ထားဆဲ |
+| Chapter 72 | Logout ပြီးနောက် Access Token သက်တမ်းကို ကိုင်တွယ်ခြင်း | စီစဉ်ထားဆဲ |
+
+## အပိုင်း ၉ — Password Reset နဲ့ Account Security
+
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 73 | Change Password နဲ့ Forgot Password ကွာခြားချက် | စီစဉ်ထားဆဲ |
+| Chapter 74 | Password Reset Token ထုတ်ခြင်းနဲ့ Hash သိမ်းခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 75 | Expiry၊ Single Use နဲ့ Account Enumeration | စီစဉ်ထားဆဲ |
+| Chapter 76 | Reset Password Endpoint | စီစဉ်ထားဆဲ |
+| Chapter 77 | Password ပြောင်းပြီး Session များ Revoke လုပ်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 78 | Admin / Staff-assisted Password Reset | စီစဉ်ထားဆဲ |
+| Chapter 79 | Login / Register / Reset Endpoints အတွက် Rate Limiting | စီစဉ်ထားဆဲ |
+| **Git Lab 06** | Team Simulation | စီစဉ်ထားဆဲ |
+
+## အပိုင်း ၁၀ — Web နဲ့ Mobile မှာ အသုံးပြုခြင်း
+
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 80 | Browser နဲ့ Mobile Token Storage ကွာခြားချက် | စီစဉ်ထားဆဲ |
+| Chapter 81 | React SPA Login / Refresh / Logout Flow | စီစဉ်ထားဆဲ |
+| Chapter 82 | HttpOnly Cookie၊ CORS နဲ့ CSRF | စီစဉ်ထားဆဲ |
+| Chapter 83 | Flutter မှာ Secure Storage နဲ့ Bearer Token | စီစဉ်ထားဆဲ |
+| Chapter 84 | Token Expired ဖြစ်တဲ့အခါ Refresh နဲ့ Retry | စီစဉ်ထားဆဲ |
+| Chapter 85 | Refresh မအောင်မြင်တဲ့အခါ Login ပြန်ဝင်စေခြင်း | စီစဉ်ထားဆဲ |
+
+## အပိုင်း ၁၁ — စမ်းသပ်ခြင်းနဲ့ Deployment
+
+| အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
+| --- | --- | --- |
+| Chapter 86 | Register → Login → Protected API → Refresh → Logout စမ်းခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 87 | Role၊ Status နဲ့ Lockout စမ်းခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 88 | Expired / Revoked / Reused Token စမ်းခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 89 | Integration Tests နဲ့ Test Database | စီစဉ်ထားဆဲ |
+| Chapter 90 | Database Schema Changes နဲ့ Deployment Configuration | စီစဉ်ထားဆဲ |
+| **Docker Lab 03** | Production & Deployment | စီစဉ်ထားဆဲ |
+| Chapter 91 | HTTPS၊ Production Secrets နဲ့ Logging | စီစဉ်ထားဆဲ |
+| Chapter 92 | API နဲ့ PostgreSQL ကို Deploy လုပ်ခြင်း | စီစဉ်ထားဆဲ |
+
+---
+
+**ရည်ရွယ်ချက်** — Auth Code ကို လိုက်ရေးနိုင်ရုံသာမက Request ဝင်လာချိန်မှ Database၊ Token နှင့် Permission စစ်ဆေးမှုအထိ Flow တစ်ခုလုံးကို နားလည်ပြီး ကိုယ်တိုင် ပြင်ဆင်တိုးချဲ့နိုင်ရန် ဖြစ်သည်။
+
+[Repository ပင်မစာမျက်နှာသို့ ပြန်ရန်](../README.md)
