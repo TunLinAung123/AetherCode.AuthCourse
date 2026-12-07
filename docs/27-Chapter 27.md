@@ -671,4 +671,4 @@ Transaction က တူညီတဲ့ Database Changes တွေကို စု
 - [ ] ယာယီ Failure Code ကို ပြန်ဖယ်ပြီးပြီ။
 - [ ] Repository တွေက Transaction ကို ကိုယ်တိုင်မဆုံးဖြတ်ဘူး။
 
-**နောက် `next` မှာ Curriculum ထဲ သတ်မှတ်ထားတဲ့ Git Lab 02 — Daily Team Workflow ကို ဆက်မယ်။ Chapter 27 အထိ ရေးထားတဲ့ AuthCourse Project ကိုပဲ အသုံးပြုမယ်။**
+**နောက်ဆက်လေ့လာရမယ့် သင်ခန်းစာက Git Lab 02 — Daily Team Workflow ဖြစ်တယ်။ Chapter 27 အထိ တည်ဆောက်ထားတဲ့ AuthCourse Project ကို ဆက်လက်အသုံးပြုမယ်။**

@@ -4,7 +4,7 @@
 
 ဒီနေ့ **GetById နဲ့ Create Action နှစ်ခုရဲ့ Database Code ကို Repository ထဲ ရွှေ့မယ်။** Endpoint URL၊ Request နဲ့ Response ပုံစံတွေက အရင်အတိုင်းပဲ ဖြစ်မယ်။
 
-ကိုယ်လိုချင်တဲ့ သင်ကြားပုံအတိုင်း—
+ဒီအခန်းကို အောက်ပါအစီအစဉ်အတိုင်း တစ်ဆင့်ချင်း လေ့လာမယ်—
 
 **Controller မှာ လိုအပ်ချက်ကြည့် → Repository Contract ရေး → Implementation ရေး → Controller ဆီပြန်လာ**
 

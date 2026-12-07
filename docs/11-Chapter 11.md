@@ -1,6 +1,6 @@
 ## သင်ခန်းစာ ၁၁ — PostgreSQL တပ်ဆင်ခြင်းနဲ့ pgAdmin အသုံးပြုခြင်း
 
-သင့်စက်မှာ PostgreSQL နဲ့ pgAdmin ရှိပြီးသားဖြစ်လို့ **လက်ရှိ Installation ကို စစ်ပြီး AuthCourse အတွက် Database သီးခြားဖန်တီးမယ်။**
+ဒီအခန်းမှာ **Windows ပေါ်ရှိ PostgreSQL Installation ကို စစ်ဆေးပြီး AuthCourse အတွက် Database သီးခြားဖန်တီးမယ်။** PostgreSQL နဲ့ pgAdmin မတပ်ဆင်ရသေးရင် အရင်တပ်ဆင်ထားဖို့ လိုအပ်တယ်။
 
 ဒီအခန်းပြီးရင်—
 
@@ -29,7 +29,7 @@ Docker PostgreSQL ကိုတော့ **သင်ခန်းစာ ၁၇ န
 
 ### ၂။ Architecture — ဒီအခန်းရဲ့ ဆက်သွယ်ပုံ
 
-လက်ရှိ သင့်စက်ထဲမှာ—
+ဒီအခန်းမှာ အသုံးပြုမယ့် Development Environment က—
 
 | Component             | ရှိနေတဲ့နေရာ                      |
 | --------------------- | --------------------------------- |
@@ -252,7 +252,7 @@ authcourse
 
 ဖြစ်ရမယ်။
 
-ဥပမာ Query Tool ကို Existing NumTrade Database မှာ ဖွင့်ထားပြီး Course SQL Run လုပ်ရင် Course Objects တွေ Existing Database ထဲ ရောက်သွားနိုင်တယ်။
+ဥပမာ Query Tool ကို အခြားလုပ်ငန်းသုံး Database တစ်ခုမှာ ဖွင့်ထားပြီး Course SQL ကို Run မိရင် သင်ခန်းစာအတွက် ဖန်တီးတဲ့ Objects တွေ အဲဒီ Database ထဲ ရောက်သွားနိုင်တယ်။ ဒါကြောင့် SQL မစမ်းခင် `authcourse` Database ကို ချိတ်ထားကြောင်း အရင်စစ်ရမယ်။
 
 **Query Tool Tab တစ်ခုစီက ကိုယ့် Connection ကိုယ်ရှိတယ်။** ဘယ်ဘက် Tree မှာ Database တခြားတစ်ခုရွေးလိုက်ရုံနဲ့ ဖွင့်ထားတဲ့ Query Tool Connection မပြောင်းပါဘူး။
 

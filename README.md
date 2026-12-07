@@ -27,6 +27,17 @@ ASP.NET Core ကို အသုံးပြု၍ လုံခြုံစိ�
 - Docker
 - Git & GitHub
 
+## .NET Version နှင့် Development Setup
+
+ဤသင်ရိုးကို **.NET 10 SDK၊ ASP.NET Core 10 နှင့် `net10.0` Target Framework** အပေါ် အခြေခံထားပါသည်။
+
+- .NET 10 SDK ကို တပ်ဆင်ထားရပါမည်။ Runtime တစ်ခုတည်းဖြင့် Project ဖန်တီးခြင်းနှင့် Build လုပ်ခြင်း မဆောင်ရွက်နိုင်ပါ။
+- စက်တွင် SDK 11 သို့မဟုတ် အခြား SDK များ ရှိပြီးသားဖြစ်လည်း .NET 10 SDK ကို တွဲတင်ထားနိုင်ပါသည်။
+- လက်တွေ့တည်ဆောက်မည့် `AuthCourse` Solution Folder တွင် `global.json` ဖြင့် .NET 10 SDK ကို ရွေးချယ်ပြီး API Project တွင် `<TargetFramework>net10.0</TargetFramework>` ကို အသုံးပြုပါမည်။
+- SDK စစ်ဆေးခြင်း၊ `global.json` ဖန်တီးခြင်းနှင့် Project Setup အဆင့်များကို [Chapter 4](docs/04-Chapter%204.md) တွင် လိုက်လုပ်နိုင်ပါသည်။
+
+ဤ Repository သည် သင်ခန်းစာများကို စုစည်းထားခြင်းဖြစ်ပါသည်။ `global.json` ကို ဖန်တီးရမည့်နေရာသည် Chapter 4 အတိုင်း လက်တွေ့ရေးသားမည့် Solution Folder ဖြစ်ပါသည်။
+
 ## လေ့လာသင်ယူမည့် ပုံစံ (Learning Approach)
 
 - လက်တွေ့အသုံးချနိုင်သော Application များ တည်ဆောက်ရင်း လေ့လာခြင်း။

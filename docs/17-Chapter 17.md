@@ -604,6 +604,6 @@ git commit -m "feat: add initial authentication database schema"
 4. မစစ်ပေးဘူး။ Creation နဲ့ Expiry အစဉ်ကိုပဲ စစ်တယ်။ လက်ရှိသက်တမ်းကို Query / Service မှာ စစ်ရမယ်။
 5. Schema Transaction ကို Commit လုပ်ပြီးသားဖြစ်ပြီး Demo Data Transaction ကိုသာ Rollback လုပ်ထားလို့ပါ။
 
-နောက် **“next”** ဆိုရင် သတ်မှတ်ထားတဲ့ **Docker Lab 01 — Fundamentals & Database Environment** ကို စမယ်။ Windows PostgreSQL ကို ဆက်ထားပြီး Docker PostgreSQL ကို `localhost:5433` နဲ့ သီးခြားစမ်းမယ်။
+နောက်ဆက်လေ့လာရမယ့် သင်ခန်းစာက **Docker Lab 01 — Fundamentals & Database Environment** ဖြစ်တယ်။ Windows PostgreSQL ကို ဆက်ထားပြီး Docker PostgreSQL ကို `localhost:5433` နဲ့ သီးခြားစမ်းမယ်။
 
 </details>
