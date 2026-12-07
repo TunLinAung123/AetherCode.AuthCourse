@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AuthCourse.Api/AuthCourse.Api.csproj" />
+  </Folder>
+</Solution>

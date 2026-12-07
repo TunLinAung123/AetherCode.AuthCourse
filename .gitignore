@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+
+# Build outputs
+**/bin/
+**/obj/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.user
