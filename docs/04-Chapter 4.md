@@ -54,7 +54,9 @@ dotnet --version
 | SDK     | Project ဖန်တီး၊ Build လုပ်၊ Development လုပ်ဖို့ |
 | Runtime | Build လုပ်ပြီးသား App ကို Run ဖို့               |
 
-ဒီ Course လိုက်ရေးဖို့ **SDK** လိုတယ်။
+ဒီ Course လိုက်ရေးဖို့ **.NET 10 SDK** လိုတယ်။ SDK 11 သို့မဟုတ် Runtime တစ်ခုတည်း ရှိရုံနဲ့ ဒီအခန်းရဲ့ Setup အတွက် မလုံလောက်ပါဘူး။ .NET 10 SDK မရှိသေးရင် [Microsoft ရဲ့ .NET 10 Download စာမျက်နှာ](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) ကနေ Windows အတွက် သင့်လျော်တဲ့ **SDK** ကို တပ်ဆင်ပါ။ တပ်ဆင်ပြီးရင် Terminal အသစ်ဖွင့်ပြီး `dotnet --list-sdks` နဲ့ ပြန်စစ်ပါ။
+
+.NET SDK Versions များကို စက်တစ်လုံးတည်းမှာ တွဲတင်ထားနိုင်တယ်။ SDK 11 ရှိပြီးသားဖြစ်လည်း ဖယ်ရှားရန် မလိုပါဘူး။ သို့သော် `global.json` မရှိရင် CLI က ပုံမှန်အားဖြင့် Installed SDK များထဲက အမြင့်ဆုံး Version ကို ရွေးနိုင်တာကြောင့် Project Folder အတွက် SDK ကို နောက်အဆင့်မှာ သတ်မှတ်မယ်။
 
 ### ၃။ Project ဖန်တီးခြင်း
 
@@ -75,6 +77,38 @@ mkdir AuthCourse
 ```powershell
 cd AuthCourse
 ```
+
+#### Project အတွက် .NET 10 SDK ကို သတ်မှတ်မယ်
+
+Solution မဖန်တီးခင် `AuthCourse` Folder အတွင်း `global.json` ဖိုင် ဖန်တီးပြီး အောက်ပါ Content ကို ထည့်ပါ—
+
+```json
+{
+  "sdk": {
+    "version": "10.0.100",
+    "rollForward": "latestFeature",
+    "allowPrerelease": false
+  }
+}
+```
+
+| Setting | အဓိပ္ပါယ် |
+| --- | --- |
+| `version: 10.0.100` | .NET 10 SDK အတွက် အနည်းဆုံး အခြေခံ Version ကို သတ်မှတ်တယ် |
+| `rollForward: latestFeature` | စက်မှာရှိတဲ့ 10.0 SDK များထဲက သင့်လျော်သော နောက်ဆုံး Feature Band နဲ့ Patch ကို ရွေးခွင့်ပြုတယ်။ SDK 11 ကို မရွေးဘူး |
+| `allowPrerelease: false` | Preview / Prerelease SDK များကို မရွေးဘူး |
+
+`10.0.100` ကို တိတိကျကျ တပ်ဆင်ထားဖို့ မလိုပါဘူး။ ဒီ Policy နဲ့ ကိုက်ညီတဲ့ ပိုသစ်သော Stable `10.0.xxx` SDK ရှိရင် အသုံးပြုနိုင်တယ်။ SDK Version ကို ရွေးတာဖြစ်ပြီး Project ရဲ့ Target Framework ကို အစားမထိုးပါဘူး။ [Microsoft Learn — global.json](https://learn.microsoft.com/en-us/dotnet/core/tools/global-json)
+
+`AuthCourse` Folder အတွင်းကနေ ထပ်စစ်ပါ—
+
+```powershell
+dotnet --version
+```
+
+Output က `10.0.xxx` ဖြစ်ရမယ်။ `A compatible .NET SDK was not found` လို Error ပြရင် Stable .NET 10 SDK တပ်ဆင်ထားမထား စစ်ပါ။ `global.json` က SDK ကို Download သို့မဟုတ် Install လုပ်မပေးပါဘူး။
+
+ဒီဖိုင်ကို Solution နဲ့အတူ ထားမယ်။ နောက် Git Lab မှာလည်း Commit လုပ်ထားမယ်။ ဒါမှ Project ကို လေ့လာသူများက တူညီတဲ့ SDK Major/Minor Version ကို အသုံးပြုနိုင်မယ်။
 
 Solution ဖန်တီးမယ်—
 
@@ -132,6 +166,14 @@ Build succeeded.
 | `AuthCourse.Api.csproj` | API Project ရဲ့ Framework၊ Package နဲ့ Build Settings |
 
 Solution တစ်ခုထဲမှာ Projects အများကြီး ပါနိုင်တယ်။ ဥပမာ နောက်ပိုင်း Test Project ထပ်ထည့်နိုင်တယ်။
+
+`AuthCourse.Api/AuthCourse.Api.csproj` ကို ဖွင့်ပြီး Target Framework ကိုလည်း စစ်ပါ—
+
+```xml
+<TargetFramework>net10.0</TargetFramework>
+```
+
+`global.json` က **Build Tools အတွက် SDK Version** ကို ရွေးပေးပြီး `TargetFramework` က **Project က Target လုပ်မယ့် .NET Version** ကို သတ်မှတ်ပေးတယ်။ ဒီသင်ရိုးမှာ နှစ်ခုလုံးကို .NET 10 အပေါ် အခြေခံထားမယ်။
 
 အခုတော့ **API Project တစ်ခုတည်းနဲ့ စမယ်။** Service၊ Repository စတာတွေကို ဒီ Project အတွင်းမှာ တာဝန်ခွဲပြီး ရေးသွားမယ်။
 
