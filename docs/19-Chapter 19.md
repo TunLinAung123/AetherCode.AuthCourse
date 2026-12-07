@@ -2,7 +2,7 @@
 
 ဒီအခန်းမှာ **AuthCourse API ကို Docker PostgreSQL နဲ့ ပထမဆုံးချိတ်မယ်။**
 
-သင်လိုချင်တဲ့ပုံစံအတိုင်း—
+ဒီအခန်းကို အောက်ပါအစီအစဉ်အတိုင်း တစ်ဆင့်ချင်း လေ့လာမယ်—
 
 **Response DTO → Controller Action အကြမ်း → လိုအပ်တဲ့ Setup → Connection Code ဖြည့် → စမ်းသပ်ခြင်း**
 

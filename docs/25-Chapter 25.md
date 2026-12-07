@@ -1,10 +1,10 @@
-ဟုတ်ပြီ။ **နောက်ပိုင်း Controller၊ Service၊ Repository တွေမှာ Primary Constructor ပုံစံကို သုံးမယ်။** Dependency ကိုလည်း `itemService`, `itemRepository` လို Parameter Name နဲ့ တိုက်ရိုက်အသုံးပြုမယ်။
-
 ## Lesson 25 — Controller၊ Service၊ Repository တာဝန်ခွဲခြင်း
 
 Lesson 24 မှာ Controller ထဲက SQL ကို Repository ထဲ ရွှေ့ပြီးပြီ။
 
 ဒီနေ့ **Controller နဲ့ Repository ကြား Service ထည့်မယ်။** အရင် GetById နဲ့ Create Endpoint တွေကိုပဲ ဆက်ပြင်မယ်။
+
+ဒီအခန်းကစပြီး Controller၊ Service နဲ့ Repository တွေမှာ **Primary Constructor** ပုံစံကို အသုံးပြုမယ်။ Dependencies တွေကိုလည်း `itemService`၊ `itemRepository` လို Parameter Name တွေနဲ့ တိုက်ရိုက်အသုံးပြုမယ်။
 
 ### 1. Concept — Service ဘာကြောင့်လိုသလဲ
 
