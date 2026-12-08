@@ -87,7 +87,7 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 30 | [Validation ကို Request Flow ထဲ ချိတ်ဆက်ခြင်း](./30-Chapter%2030.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 31 | [Global Exception Handling နဲ့ Problem Details](./31-Chapter%2031.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 32 | [Logging နဲ့ Sensitive Data ကို ထိန်းသိမ်းခြင်း](./32-Chapter%2032.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 33 | Configuration၊ Options Pattern နဲ့ Secrets | စီစဉ်ထားဆဲ |
+| Chapter 33 | [Configuration၊ Options Pattern နဲ့ Secrets](./33-Chapter%2033.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 34 | User CRUD ကို အရင်တည်ဆောက်ပြီး Data Flow နားလည်ခြင်း | စီစဉ်ထားဆဲ |
 | **Git Lab 03** | Pull Request & Code Review | စီစဉ်ထားဆဲ |
 | **Docker Lab 02** | API Containerization | စီစဉ်ထားဆဲ |
