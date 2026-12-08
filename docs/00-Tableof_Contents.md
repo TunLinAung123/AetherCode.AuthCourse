@@ -85,7 +85,7 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 28 | [Request / Response Models ခွဲခြင်း](./28-Chapter%2028.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 29 | [FluentValidation နဲ့ Input Validation](./29-Chapter%2029.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 30 | [Validation ကို Request Flow ထဲ ချိတ်ဆက်ခြင်း](./30-Chapter%2030.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 31 | Global Exception Handling နဲ့ Problem Details | စီစဉ်ထားဆဲ |
+| Chapter 31 | [Global Exception Handling နဲ့ Problem Details](./31-Chapter%2031.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 32 | Logging နဲ့ Sensitive Data ကို ထိန်းသိမ်းခြင်း | စီစဉ်ထားဆဲ |
 | Chapter 33 | Configuration၊ Options Pattern နဲ့ Secrets | စီစဉ်ထားဆဲ |
 | Chapter 34 | User CRUD ကို အရင်တည်ဆောက်ပြီး Data Flow နားလည်ခြင်း | စီစဉ်ထားဆဲ |
