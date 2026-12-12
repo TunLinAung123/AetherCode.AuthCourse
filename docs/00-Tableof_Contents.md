@@ -17,7 +17,7 @@ ASP.NET Core Authentication & Authorization ကို အခြေခံမှ�
 | [Docker Lab 01 — Fundamentals & Database Environment](./18-01-DockerLab%2001.md) | Chapter 17 ပြီးနောက်၊ Chapter 18 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
 | [Git Lab 02 — Daily Team Workflow](./28-01-GitLab%2002.md) | Chapter 27 ပြီးနောက်၊ Chapter 28 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
 | [Git Lab 03 — Pull Request & Code Review](./35-01-GitLab%2003.md) | Chapter 34 ပြီးနောက်၊ Chapter 35 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
-| Docker Lab 02 — API Containerization | Chapter 34 ပြီးနောက်၊ Chapter 35 မတိုင်မီ | စီစဉ်ထားဆဲ |
+| [Docker Lab 02 — API Containerization](./35-02-DockerLab%2002.md) | Chapter 34 ပြီးနောက်၊ Chapter 35 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
 | Git Lab 04 — Merge Conflicts | Chapter 52 ပြီးနောက်၊ Chapter 53 မတိုင်မီ | စီစဉ်ထားဆဲ |
 | Git Lab 05 — Mistakes & Recovery | Chapter 60 ပြီးနောက်၊ Chapter 61 မတိုင်မီ | စီစဉ်ထားဆဲ |
 | Git Lab 06 — Team Simulation | Chapter 79 ပြီးနောက်၊ Chapter 80 မတိုင်မီ | စီစဉ်ထားဆဲ |
@@ -90,7 +90,7 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 33 | [Configuration၊ Options Pattern နဲ့ Secrets](./33-Chapter%2033.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 34 | [User CRUD ကို အရင်တည်ဆောက်ပြီး Data Flow နားလည်ခြင်း](./34-Chapter%2034.md) | ဖတ်ရှုနိုင်ပြီ |
 | **Git Lab 03** | [Pull Request & Code Review](./35-01-GitLab%2003.md) | ဖတ်ရှုနိုင်ပြီ |
-| **Docker Lab 02** | API Containerization | စီစဉ်ထားဆဲ |
+| **Docker Lab 02** | [API Containerization](./35-02-DockerLab%2002.md) | ဖတ်ရှုနိုင်ပြီ |
 
 ## အပိုင်း ၅ — Authentication အလုပ်လုပ်ပုံ
 
