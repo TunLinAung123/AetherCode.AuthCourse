@@ -99,7 +99,7 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 35 | [Authentication နဲ့ Authorization ကွာခြားချက်](./35-Chapter%2035.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 36 | [Password Hashing၊ Salt နဲ့ BCrypt](./36-Chapter%2036.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 37 | [Cookie Auth နဲ့ Bearer Token Auth](./37-Chapter%2037.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 38 | JWT Header၊ Payload၊ Signature | စီစဉ်ထားဆဲ |
+| Chapter 38 | [JWT Header၊ Payload၊ Signature](./38-Chapter%2038.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 39 | JWT ကို ဖတ်ခြင်းနဲ့ Validate လုပ်ခြင်း ကွာခြားချက် | စီစဉ်ထားဆဲ |
 | Chapter 40 | Claims၊ Identity နဲ့ `ClaimsPrincipal` | စီစဉ်ထားဆဲ |
 | Chapter 41 | Authentication Scheme၊ Handler နဲ့ Middleware | စီစဉ်ထားဆဲ |
