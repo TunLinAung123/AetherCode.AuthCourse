@@ -111,7 +111,7 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
 | --- | --- | --- |
 | Chapter 44 | [Users Table နဲ့ Account Rules သတ်မှတ်ခြင်း](./44-Chapter%2044.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 45 | Phone Number နဲ့ Password Validation | စီစဉ်ထားဆဲ |
+| Chapter 45 | [Phone Number နဲ့ Password Validation](./45-Chapter%2045.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 46 | Register Flow နဲ့ Duplicate Account Handling | စီစဉ်ထားဆဲ |
 | Chapter 47 | Password Hash သိမ်းခြင်းနဲ့ Verify လုပ်ခြင်း | စီစဉ်ထားဆဲ |
 | Chapter 48 | Login Flow နဲ့ Generic Error Responses | စီစဉ်ထားဆဲ |
