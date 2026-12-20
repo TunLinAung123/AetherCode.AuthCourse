@@ -115,9 +115,9 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 46 | [Register Flow နဲ့ Duplicate Account Handling](./46-Chapter%2046.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 47 | [Password Hash သိမ်းခြင်းနဲ့ Verify လုပ်ခြင်း](./47-Chapter%2047.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 48 | [Login Flow နဲ့ Generic Error Responses](./48-Chapter%2048.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 49 | JWT Options နဲ့ Token Service | စီစဉ်ထားဆဲ |
-| Chapter 50 | Access Token ထုတ်ခြင်းနဲ့ Validate လုပ်ခြင်း | စီစဉ်ထားဆဲ |
-| Chapter 51 | Protected Endpoint နဲ့ Current User ID ရယူခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 49 | [JWT Options နဲ့ Token Service](./49-Chapter%2049.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 50 | [Access Token ထုတ်ခြင်းနဲ့ Validate လုပ်ခြင်း](./50-Chapter%2050.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 51 | [Protected Endpoint နဲ့ Current User ID ရယူခြင်း](./51-Chapter%2051.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 52 | Failed Login Attempts နဲ့ Temporary Lockout | စီစဉ်ထားဆဲ |
 | **Git Lab 04** | Merge Conflicts | စီစဉ်ထားဆဲ |
 

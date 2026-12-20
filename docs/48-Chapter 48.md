@@ -276,4 +276,4 @@ Controller က HTTP Response ကို ရွေးပြီး Service က Cred
 
 ---
 
-[ယခင်အခန်း — Chapter 47](./47-Chapter%2047.md) | [Table of Contents](./00-Tableof_Contents.md)
+[ယခင်အခန်း — Chapter 47](./47-Chapter%2047.md) | [Table of Contents](./00-Tableof_Contents.md) | [နောက်အခန်း — Chapter 49](./49-Chapter%2049.md)
