@@ -166,4 +166,4 @@ Register က Hash ထုတ်ရန် BcryptPasswordHasher သုံးပြ�
 
 ---
 
-[ယခင်အခန်း — Chapter 46](./46-Chapter%2046.md) | [Table of Contents](./00-Tableof_Contents.md)
+[ယခင်အခန်း — Chapter 46](./46-Chapter%2046.md) | [Table of Contents](./00-Tableof_Contents.md) | [နောက်အခန်း — Chapter 48](./48-Chapter%2048.md)
