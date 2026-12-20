@@ -103,7 +103,7 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 39 | [JWT ကို ဖတ်ခြင်းနဲ့ Validate လုပ်ခြင်း ကွာခြားချက်](./39-Chapter%2039.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 40 | [Claims၊ Identity နဲ့ `ClaimsPrincipal`](./40-Chapter%2040.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 41 | [Authentication Scheme၊ Handler နဲ့ Middleware](./41-Chapter%2041.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 42 | `AddAuthentication()`၊ `UseAuthentication()` နဲ့ `[Authorize]` | စီစဉ်ထားဆဲ |
+| Chapter 42 | [`AddAuthentication()`၊ `UseAuthentication()` နဲ့ `[Authorize]`](./42-Chapter%2042.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 43 | `401 Unauthorized` နဲ့ `403 Forbidden` | စီစဉ်ထားဆဲ |
 
 ## အပိုင်း ၆ — Register နဲ့ Login တည်ဆောက်ခြင်း
