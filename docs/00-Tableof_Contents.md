@@ -126,7 +126,7 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | အခန်း / Lab | သင်ခန်းစာ | အခြေအနေ |
 | --- | --- | --- |
 | Chapter 53 | [Admin၊ Staff၊ User Roles](./53-Chapter%2053.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 54 | Role-based Authorization | စီစဉ်ထားဆဲ |
+| Chapter 54 | [Role-based Authorization](./54-Chapter%2054.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 55 | Claim-based နဲ့ Policy-based Authorization | စီစဉ်ထားဆဲ |
 | Chapter 56 | Admin / Staff က Account ဖန်တီးခွင့် သတ်မှတ်ခြင်း | စီစဉ်ထားဆဲ |
 | Chapter 57 | PREPAID / CREDIT Account Rules | စီစဉ်ထားဆဲ |
