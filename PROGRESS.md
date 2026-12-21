@@ -2,12 +2,12 @@
 
 [သင်ရိုးစာရင်း](docs/00-Tableof_Contents.md) · [ရေးသားပုံ](AGENTS.md)
 
-[Chapter 52](docs/52-Chapter%2052.md) နဲ့ [Git Lab 04](docs/53-01-GitLab%2004.md) အထိ တင်ပြီးပါပြီ။
+[Chapter 53 — Admin၊ Staff၊ User Roles](docs/53-Chapter%2053.md) အထိ တင်ပြီးပါပြီ။
 
-## နောက်တစ်ခန်း — Chapter 53 — Admin၊ Staff၊ User Roles
+## နောက်တစ်ခန်း — Chapter 54 — Role-based Authorization
 
-Chapter 44 ရဲ့ Account Rules၊ 49–51 ရဲ့ JWT၊ Current User နဲ့ Chapter 52 ရဲ့ LoginService ကို အခြေခံပါ။ Lockout စစ်ပြီးမှ Token ထုတ်တဲ့ Flow ကို ဆက်ထိန်းပါ။
+Chapter 53 က AppRoles၊ UPDATE RETURNING role နဲ့ JWT RoleClaimType = "role" ကို သုံးပါ။ Chapter 51 ရဲ့ sub validation နဲ့ Chapter 52 ရဲ့ Lockout ကို ဆက်ထားပါ။ Token အသစ်နဲ့ 401၊ 403၊ 200 ခွဲစမ်းပါ။ ယာယီ GetMyRole Action ကို ဖယ်ထားနိုင်ပါတယ်။
 
 ## စမ်းသပ်ရန် ကျန်ရှိချက်
 
-Chapter 48–52 ကို .NET 10 နဲ့ PostgreSQL မှာ Build / Run ပြီး Concurrent Login နဲ့ Expiration စမ်းပါ။ Lab ရဲ့ Git Merge Flow ကို Linux မှာ စမ်းပြီးပါပြီ။ Windows PowerShell မှာ ထပ်စစ်ရန် ကျန်ပါတယ်။
+Chapter 48–53 ကို .NET 10 နဲ့ PostgreSQL မှာ Build / Run ပြီး Concurrent Login၊ Expiration နဲ့ Role Mapping စမ်းပါ။ Git Lab 04 ကို Windows PowerShell မှာ ထပ်စစ်ရန် ကျန်ပါတယ်။
