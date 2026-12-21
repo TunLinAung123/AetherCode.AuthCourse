@@ -127,9 +127,9 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | --- | --- | --- |
 | Chapter 53 | [Admin၊ Staff၊ User Roles](./53-Chapter%2053.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 54 | [Role-based Authorization](./54-Chapter%2054.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 55 | Claim-based နဲ့ Policy-based Authorization | စီစဉ်ထားဆဲ |
-| Chapter 56 | Admin / Staff က Account ဖန်တီးခွင့် သတ်မှတ်ခြင်း | စီစဉ်ထားဆဲ |
-| Chapter 57 | PREPAID / CREDIT Account Rules | စီစဉ်ထားဆဲ |
+| Chapter 55 | [Claim-based နဲ့ Policy-based Authorization](./55-Chapter%2055.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 56 | [Admin / Staff က Account ဖန်တီးခွင့် သတ်မှတ်ခြင်း](./56-Chapter%2056.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 57 | [PREPAID / CREDIT Account Rules](./57-Chapter%2057.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 58 | ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း | စီစဉ်ထားဆဲ |
 | Chapter 59 | Active၊ Suspended၊ Blocked Status | စီစဉ်ထားဆဲ |
 | Chapter 60 | Token ထုတ်ပြီးနောက် User Status ပြောင်းသွားတဲ့အခါ ကိုင်တွယ်ခြင်း | စီစဉ်ထားဆဲ |

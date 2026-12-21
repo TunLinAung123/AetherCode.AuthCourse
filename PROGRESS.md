@@ -2,12 +2,12 @@
 
 [သင်ရိုးစာရင်း](docs/00-Tableof_Contents.md) · [ရေးသားပုံ](AGENTS.md)
 
-[Chapter 54 — Role-based Authorization](docs/54-Chapter%2054.md) အထိ တင်ပြီးပါပြီ။
+[Chapter 57 — PREPAID / CREDIT Account Rules](docs/57-Chapter%2057.md) အထိ တင်ပြီးပါပြီ။
 
-## နောက်တစ်ခန်း — Chapter 55 — Claim-based နဲ့ Policy-based Authorization
+## နောက်တစ်ခန်း — Chapter 58 — ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း
 
-Chapter 53 က AppRoles၊ JWT role Claim နဲ့ Chapter 54 က ADMIN သို့မဟုတ် STAFF စည်းမျဉ်းကို အခြေခံပါ။ RoleLabController နဲ့ Program.cs ရဲ့ Local Test Block ကို ဖယ်ထားနိုင်ပါတယ်။ Chapter 51 ရဲ့ sub validation နဲ့ Chapter 52 Lockout ဆက်ထိန်းပါ။
+Chapter 55 က CanReadUsers၊ Chapter 56 က Actor / Target နဲ့ created_by၊ Chapter 57 က AccountTypeRules ကို ပြန်စစ်ပါ။ ဖန်တီးသူမှတ်တမ်းနဲ့ လက်ရှိ Ownership ကို ခွဲသတ်မှတ်ပါ။
 
 ## စမ်းသပ်ရန် ကျန်ရှိချက်
 
-Chapter 48–54 ကို .NET 10 နဲ့ PostgreSQL မှာ Build / Run ပြီး Concurrent Login၊ Expiration၊ Role Mapping၊ Local Role Test နဲ့ 401/403/200 HTTP Matrix စမ်းပါ။ Git Lab 04 ကို Windows PowerShell မှာ ထပ်စစ်ရန် ကျန်ပါတယ်။
+Chapter 48–57 ကို .NET 10 နဲ့ PostgreSQL မှာ Build / Run ပြီး Lockout၊ JWT၊ Policy၊ Account Creation၊ Constraint နဲ့ Feature Matrix စမ်းပါ။ Initial Admin Setup နဲ့ First Login Password Change ကျန်ပါတယ်။ Git Lab 04 ကို Windows PowerShell မှာ ထပ်စစ်ရန် ကျန်ပါတယ်။
