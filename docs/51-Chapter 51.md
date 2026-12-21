@@ -424,4 +424,4 @@ JWT Handler က Principal ကို တည်ဆောက်ပြီး UserIdC
 
 ---
 
-[ယခင်အခန်း — Chapter 50](./50-Chapter%2050.md) | [Table of Contents](./00-Tableof_Contents.md)
+[ယခင်အခန်း — Chapter 50](./50-Chapter%2050.md) | [Table of Contents](./00-Tableof_Contents.md) | [Chapter 52](./52-Chapter%2052.md)

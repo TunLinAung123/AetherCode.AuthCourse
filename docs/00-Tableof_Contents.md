@@ -18,7 +18,7 @@ ASP.NET Core Authentication & Authorization ကို အခြေခံမှ�
 | [Git Lab 02 — Daily Team Workflow](./28-01-GitLab%2002.md) | Chapter 27 ပြီးနောက်၊ Chapter 28 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
 | [Git Lab 03 — Pull Request & Code Review](./35-01-GitLab%2003.md) | Chapter 34 ပြီးနောက်၊ Chapter 35 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
 | [Docker Lab 02 — API Containerization](./35-02-DockerLab%2002.md) | Chapter 34 ပြီးနောက်၊ Chapter 35 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
-| Git Lab 04 — Merge Conflicts | Chapter 52 ပြီးနောက်၊ Chapter 53 မတိုင်မီ | စီစဉ်ထားဆဲ |
+| [Git Lab 04 — Merge Conflicts](./53-01-GitLab%2004.md) | Chapter 52 ပြီးနောက်၊ Chapter 53 မတိုင်မီ | ဖတ်ရှုနိုင်ပြီ |
 | Git Lab 05 — Mistakes & Recovery | Chapter 60 ပြီးနောက်၊ Chapter 61 မတိုင်မီ | စီစဉ်ထားဆဲ |
 | Git Lab 06 — Team Simulation | Chapter 79 ပြီးနောက်၊ Chapter 80 မတိုင်မီ | စီစဉ်ထားဆဲ |
 | Docker Lab 03 — Production & Deployment | Chapter 90 ပြီးနောက်၊ Chapter 91 မတိုင်မီ | စီစဉ်ထားဆဲ |
@@ -118,8 +118,8 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 49 | [JWT Options နဲ့ Token Service](./49-Chapter%2049.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 50 | [Access Token ထုတ်ခြင်းနဲ့ Validate လုပ်ခြင်း](./50-Chapter%2050.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 51 | [Protected Endpoint နဲ့ Current User ID ရယူခြင်း](./51-Chapter%2051.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 52 | Failed Login Attempts နဲ့ Temporary Lockout | စီစဉ်ထားဆဲ |
-| **Git Lab 04** | Merge Conflicts | စီစဉ်ထားဆဲ |
+| Chapter 52 | [Failed Login Attempts နဲ့ Temporary Lockout](./52-Chapter%2052.md) | ဖတ်ရှုနိုင်ပြီ |
+| **Git Lab 04** | [Merge Conflicts](./53-01-GitLab%2004.md) | ဖတ်ရှုနိုင်ပြီ |
 
 ## အပိုင်း ၇ — Authorization နဲ့ User Management
 
