@@ -130,9 +130,9 @@ Docker အခြေခံကို ပိုမိုရှင်းလင်း
 | Chapter 55 | [Claim-based နဲ့ Policy-based Authorization](./55-Chapter%2055.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 56 | [Admin / Staff က Account ဖန်တီးခွင့် သတ်မှတ်ခြင်း](./56-Chapter%2056.md) | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 57 | [PREPAID / CREDIT Account Rules](./57-Chapter%2057.md) | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 58 | ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း | စီစဉ်ထားဆဲ |
-| Chapter 59 | Active၊ Suspended၊ Blocked Status | စီစဉ်ထားဆဲ |
-| Chapter 60 | Token ထုတ်ပြီးနောက် User Status ပြောင်းသွားတဲ့အခါ ကိုင်တွယ်ခြင်း | စီစဉ်ထားဆဲ |
+| Chapter 58 | [ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း](./58-Chapter%2058.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 59 | [Active၊ Suspended၊ Blocked Status](./59-Chapter%2059.md) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 60 | [Token ထုတ်ပြီးနောက် User Status ပြောင်းသွားတဲ့အခါ ကိုင်တွယ်ခြင်း](./60-Chapter%2060.md) | ဖတ်ရှုနိုင်ပြီ |
 | **Git Lab 05** | Mistakes & Recovery | စီစဉ်ထားဆဲ |
 
 ## အပိုင်း ၈ — Refresh Token နဲ့ Session Management

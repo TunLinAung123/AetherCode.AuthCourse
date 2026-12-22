@@ -2,12 +2,12 @@
 
 [သင်ရိုးစာရင်း](docs/00-Tableof_Contents.md) · [ရေးသားပုံ](AGENTS.md)
 
-[Chapter 57 — PREPAID / CREDIT Account Rules](docs/57-Chapter%2057.md) အထိ တင်ပြီးပါပြီ။
+[Chapter 60 — Token ထုတ်ပြီးနောက် User Status ပြောင်းသွားတဲ့အခါ ကိုင်တွယ်ခြင်း](docs/60-Chapter%2060.md) အထိ တင်ပြီးပါပြီ။
 
-## နောက်တစ်ခန်း — Chapter 58 — ကိုယ့် Data ကိုသာ ဝင်ကြည့်နိုင်အောင် စစ်ခြင်း
+## နောက်သင်ခန်းစာ — Git Lab 05 — Mistakes & Recovery
 
-Chapter 55 က CanReadUsers၊ Chapter 56 က Actor / Target နဲ့ created_by၊ Chapter 57 က AccountTypeRules ကို ပြန်စစ်ပါ။ ဖန်တီးသူမှတ်တမ်းနဲ့ လက်ရှိ Ownership ကို ခွဲသတ်မှတ်ပါ။
+Git Lab 04 နဲ့ git status၊ diff၊ log ကို ပြန်ကြည့်ပါ။ သီးသန့် Lab Repo မှာ စမ်းပါ။ ပြီးရင် Chapter 61 — Access Token တစ်ခုတည်း ဘာကြောင့် မလုံလောက်သလဲ အတွက် Chapter 50၊ 59–60 ကို ပြန်ကြည့်ပါ။
 
 ## စမ်းသပ်ရန် ကျန်ရှိချက်
 
-Chapter 48–57 ကို .NET 10 နဲ့ PostgreSQL မှာ Build / Run ပြီး Lockout၊ JWT၊ Policy၊ Account Creation၊ Constraint နဲ့ Feature Matrix စမ်းပါ။ Initial Admin Setup နဲ့ First Login Password Change ကျန်ပါတယ်။ Git Lab 04 ကို Windows PowerShell မှာ ထပ်စစ်ရန် ကျန်ပါတယ်။
+Chapter 48–60 ကို .NET 10 နဲ့ PostgreSQL မှာ Build / Run ပြီး Lockout၊ JWT၊ Policy၊ Account Creation၊ Constraint၊ Feature Matrix၊ Customer Scope၊ Status Concurrency နဲ့ Token အဟောင်းကို စမ်းပါ။ Initial Admin Setup၊ First Login Password Change နဲ့ Database Error အတွက် 503 Mapping ကျန်ပါတယ်။ Git Lab 04 ကို Windows PowerShell မှာ ထပ်စစ်ရန် ကျန်ပါတယ်။
